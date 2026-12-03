@@ -1,0 +1,185 @@
+{
+  "metadata": {
+    "title": "Gate Automation & Repairs Auckland | Innertech Ltd",
+    "description": "Gate automation, repairs, servicing and access control across Auckland. Residential and commercial. Free quotes on new gates and automation.",
+    "tagline": "Intelligent Automation, Seamless Entry"
+  },
+  "common": {
+    "skipToContent": "Skip to content",
+    "callUs": "Call us",
+    "getQuote": "Get a free quote",
+    "bookRepair": "Book a repair",
+    "language": "Language",
+    "menu": "Menu",
+    "close": "Close",
+    "servicingAuckland": "Servicing all of Auckland",
+    "brandName": "Innertech Gates"
+  },
+  "nav": {
+    "services": "Services",
+    "projects": "Projects",
+    "about": "About us",
+    "faq": "FAQ",
+    "contact": "Contact",
+    "areas": "Areas",
+    "caseStudies": "Case studies",
+    "caseStudy": "Case study",
+    "all": {
+      "services": "All services",
+      "projects": "All projects",
+      "areas": "All areas",
+      "about": "About Innertech"
+    },
+    "aboutLinks": {
+      "story": "Our story, since 2005",
+      "vision": "Vision, mission and values",
+      "team": "Meet the team",
+      "reviews": "Reviews",
+      "faq": "Questions and answers"
+    }
+  },
+  "home": {
+    "railSentence": "We install, repair and service automatic gates across Auckland, since 2005.",
+    "trust": {
+      "heading": "Innertech in numbers",
+      "years": "Years looking after Auckland gates",
+      "google": "Google rating, from {count} reviews",
+      "builderscrack": "Reviews from clients on Builderscrack",
+      "brands": "Motor and intercom brands we install and repair"
+    },
+    "servicesHeading": "Everything a gate needs",
+    "checkerHeading": "What is your gate doing?",
+    "checkerIntro": "Pick the closest. We’ll tell you what it usually is, and what we do about it.",
+    "checkerCauses": "Usually one of these",
+    "checkerRemedy": "What we do",
+    "checkerService": "More on {service}",
+    "checkerPrompt": "Choose a symptom to see the usual causes.",
+    "projectsHeading": "Projects",
+    "projectsRemark": "Every gate here was installed and automated by our own team.",
+    "projectsAll": "See all projects",
+    "brandsHeading": "Brands we fix",
+    "brandsIntro": "{count} motor and intercom brands, and most others. If it opens a gate, we can usually fix it.",
+    "brandsMotors": "Motors",
+    "brandsIntercoms": "Intercoms and access",
+    "brandsSites": "Recent sites",
+    "stepsHeading": "How a job runs",
+    "stepsIntro": "From the first call to the six-monthly service, the same small team looks after your gate.",
+    "steps": {
+      "contact": {
+        "lead": "You call or message.",
+        "body": "Ring 09 218 7975 or 021 860 547, or send the form. You talk to the people who will do the work, not a call centre."
+      },
+      "visit": {
+        "lead": "We visit and quote.",
+        "body": "Free for new gates and automation. We look at the site, the gate and the power, and quote in writing."
+      },
+      "work": {
+        "lead": "We install or repair.",
+        "body": "Our technicians fit, wire and commission the system, then show you how it works."
+      },
+      "care": {
+        "lead": "We keep it running.",
+        "body": "A service every six months keeps the gate safe and the motor lasting. We remind you when it is due."
+      }
+    },
+    "sheetHeading": "What it costs",
+    "sheetNote": "Our pricing policy, plainly.",
+    "sheet": {
+      "newGates": "New gates and automation",
+      "siteVisit": "Site visit",
+      "quote": "Written quote",
+      "deposit": "Deposit on acceptance",
+      "repairs": "Repairs",
+      "callOut": "Call-out and repair",
+      "diagnosis": "Fault explained before work",
+      "servicing": "Servicing (IMR)",
+      "imr": "Inspection, maintenance, report",
+      "frequency": "Recommended",
+      "commercial": "Commercial agreements",
+      "free": "Free",
+      "perJob": "Per job",
+      "included": "Included",
+      "perVisit": "Per visit",
+      "sixMonths": "Every 6 months",
+      "priority": "Priority response",
+      "hours": "Monday to Friday, 8:00am to 4:30pm",
+      "afterHours": "After hours: {phone}",
+      "docTitle": "Quote",
+      "preparedFor": "Prepared for",
+      "you": "You and your gate",
+      "scope": "Scope",
+      "item": "Item",
+      "price": "Price",
+      "dueToday": "To pay today",
+      "stamp": "Free",
+      "stampDetail": "Visit and quote",
+      "repairsDetail": "We explain the fault before any work starts, then quote the job.",
+      "servicingDetail": "Inspection, maintenance and a written report each visit. Commercial agreements get priority response."
+    },
+    "faqHeading": "Questions, answered",
+    "faqIntro": "Ask us the way you would on the phone. These are the questions we hear most.",
+    "faqStatus": "Replies Monday to Friday, 8:00am to 4:30pm",
+    "faqGreeting": "Kia ora! Ask us anything about your gate. Here are the questions we get asked most.",
+    "faqTyping": "Innertech is typing",
+    "faqAsk": "Ask a question",
+    "faqDone": "That covers the common ones. Anything else, give us a call and talk to the team.",
+    "facts": {
+      "hours": "Monday to Friday, 8:00am to 4:30pm",
+      "area": "All of Auckland, Orewa to Pukekohe",
+      "afterHours": "After hours and emergencies: {phone}"
+    },
+    "contactHeading": "Talk to us",
+    "contactOpen": "Open now · until 4:30pm",
+    "contactOpensToday": "Closed · opens today at 8:00am",
+    "contactOpensTomorrow": "Closed · opens tomorrow at 8:00am",
+    "contactOpensMonday": "Closed · opens Monday at 8:00am",
+    "contactEmergency": "Emergencies and after hours:",
+    "contactHours": "Hours",
+    "contactWeekdays": "Mon – Fri",
+    "contactWeekend": "Sat – Sun",
+    "contactClosed": "Closed",
+    "contactAfterHours": "After hours",
+    "areasHeading": "Areas we cover",
+    "heroTitle": "Gate automation across Auckland",
+    "projectsFilters": {
+      "all": "All",
+      "automation": "Automation",
+      "custom": "Custom gates",
+      "commercial": "Commercial",
+      "access": "Access control"
+    }
+  },
+  "phones": {
+    "freephone": "Freephone",
+    "office": "Office",
+    "mobile": "Mobile",
+    "afterHours": "After hours"
+  },
+  "footer": {
+    "contact": "Contact",
+    "follow": "Follow us",
+    "privacy": "Privacy policy",
+    "termsOfTrade": "Terms of trade",
+    "websiteTerms": "Website terms",
+    "rights": "© {year} {identity}. NZBN {nzbn}.",
+    "backToTop": "Back to top",
+    "builtWith": "Built with",
+    "builtBy": "by"
+  },
+  "service": {
+    "includesHeading": "What we cover",
+    "faqHeading": "Questions about {service}",
+    "relatedHeading": "Recent work",
+    "otherServices": "Other services"
+  },
+  "hero": {
+    "loading": "Loading Innertech Gates",
+    "loaderLine": "Gate automation across Auckland, since 2005",
+    "closeGate": "Close the gate",
+    "openGate": "Open the gate",
+    "signWarning": "Warning",
+    "signLine": "If your gate doesn't close like this one,",
+    "signAction": "let's talk",
+    "signSmall": "Innertech Gates · Freephone"
+  }
+}

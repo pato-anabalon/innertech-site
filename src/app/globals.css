@@ -1,0 +1,337 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/sora';
+@import '@fontsource-variable/red-hat-text';
+
+/*
+ * Innertech tokens. Colours come from the logo; Sora for headings, Red Hat Text for body copy,
+ * Conthrax (the wordmark's face) for the display word.
+ */
+@theme {
+  --color-orange: #f68a21;
+  --color-periwinkle: #9daed8;
+  --color-royal: #2d3d97;
+  --color-navy: #1a1644;
+  --color-ink: #13112f;
+  --color-paper: #f4f4f1;
+  --color-stone: #e6e6e1;
+  --color-slate: #4a4866;
+  --color-gate: #282828;
+  --color-steel: #a3a6ab;
+  --color-warning: #d4211c;
+
+  /* Chinese falls back to system faces: neither family carries CJK. */
+  --font-sans:
+    'Red Hat Text Variable', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', ui-sans-serif,
+    system-ui, sans-serif;
+  --font-heading:
+    'Sora Variable', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', ui-sans-serif, system-ui,
+    sans-serif;
+
+  /* Type steps */
+  --text-giant: clamp(1.5rem, 6vw, 7.25rem);
+  --text-display: clamp(2.75rem, 6.4vw, 7.5rem);
+  --text-title: clamp(1.875rem, 3.4vw, 3.5rem);
+  --text-statement: clamp(1.25rem, 1.9vw, 1.75rem);
+  --text-lead: clamp(1.125rem, 1.5vw, 1.4375rem);
+  --text-body: clamp(1.125rem, 1rem + 0.2vw, 1.1875rem);
+  --text-small: 0.9375rem;
+
+  --font-display: var(--font-conthrax), 'Sora Variable', ui-sans-serif, system-ui, sans-serif;
+
+  --ease-gate: cubic-bezier(0.65, 0, 0.35, 1);
+  --ease-out-soft: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+:root {
+  --gutter: clamp(16px, 2.2vw, 32px);
+  --section-gap: clamp(96px, 13vw, 200px);
+  --rail-height: 76px;
+  --w-heading: 600;
+  --w-body: 400;
+  --ls-heading: -0.02em;
+  --ls-body: 0em;
+  --lh-heading: 1.08;
+  --lh-body: 1.6;
+  --bg: var(--color-paper);
+  --surface: var(--color-stone);
+  --ink: var(--color-ink);
+  --muted: var(--color-slate);
+  --accent: var(--color-orange);
+}
+
+html {
+  scroll-padding-top: calc(var(--rail-height) + 16px);
+}
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: var(--text-body);
+  font-weight: var(--w-body);
+  letter-spacing: var(--ls-body);
+  line-height: var(--lh-body);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-heading);
+  font-weight: var(--w-heading);
+  letter-spacing: var(--ls-heading);
+  line-height: var(--lh-heading);
+}
+
+:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+
+::selection {
+  background: var(--color-orange);
+  color: var(--color-ink);
+}
+
+/* Display face: Conthrax, the wordmark's typeface (one weight, SemiBold). */
+@utility font-display {
+  font-family: var(--font-display);
+  font-weight: 600;
+  letter-spacing: 0;
+  text-transform: uppercase;
+}
+
+/* Headings: Sora set tight. */
+@utility font-heading {
+  font-family: var(--font-heading);
+  letter-spacing: var(--ls-heading);
+}
+
+@utility frame {
+  padding-inline: var(--gutter);
+}
+
+/* The width of the services row: three folders and the faded margins either side of them. Sections
+   set in `scene-frame` share its edges on desktop; on smaller screens it is the plain frame. */
+@media (width >= 64rem) {
+  :root {
+    --scene-fade: clamp(40px, 5vw, 96px);
+    --scene-gap: 24px;
+    --scene-card: min(
+      calc((100vw - 2 * var(--gutter) - 2 * var(--scene-fade) - 2 * var(--scene-gap)) / 3),
+      46svh,
+      420px
+    );
+    --scene-window: calc(3 * var(--scene-card) + 2 * var(--scene-gap) + 2 * var(--scene-fade));
+  }
+}
+
+@utility scene-frame {
+  padding-inline: var(--gutter);
+
+  @media (width >= 64rem) {
+    width: var(--scene-window);
+    margin-inline: auto;
+    padding-inline: var(--scene-fade);
+  }
+}
+
+@utility grid-12 {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  column-gap: var(--gutter);
+}
+
+@utility tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* The FAQ chat: a message rising into the thread, and the three dots of someone typing. */
+@keyframes bubble-in {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+}
+
+@keyframes typing-dot {
+  0%,
+  60%,
+  100% {
+    opacity: 0.35;
+    transform: translateY(0);
+  }
+  30% {
+    opacity: 1;
+    transform: translateY(-4px);
+  }
+}
+
+/* Torn top and bottom edge of the printed service sheet (a mask, not a visible fill). */
+.sheet-edge {
+  --tooth: 14px;
+  /* prettier-ignore */
+  --edge-bottom: conic-gradient(from -45deg at bottom, #0000, #000 1deg 89deg, #0000 90deg); /* taste-skill-ignore: mask only */
+  /* prettier-ignore */
+  --edge-top: conic-gradient(from 135deg at top, #0000, #000 1deg 89deg, #0000 90deg); /* taste-skill-ignore: mask only */
+  mask:
+    var(--edge-bottom) bottom / var(--tooth) 51% repeat-x,
+    var(--edge-top) top / var(--tooth) 51% repeat-x;
+}
+
+/* The one marquee: the areas we cover, moving at a slow constant speed. */
+.marquee {
+  animation: marquee 60s linear infinite;
+}
+
+.marquee:hover {
+  animation-play-state: paused;
+}
+
+@keyframes marquee {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.marquee-reverse {
+  animation-direction: reverse;
+}
+
+/* A logo on the brands rail catching the light for a moment, as if a pulse had passed behind it. */
+/* A beam of light sweeping through the footer's wordmark. */
+@keyframes wordmark-sweep {
+  from {
+    background-position: 100% 0;
+  }
+
+  to {
+    background-position: 0% 0;
+  }
+}
+
+@keyframes logo-glint {
+  0%,
+  78%,
+  100% {
+    filter: none;
+  }
+  88% {
+    filter: drop-shadow(0 0 10px rgb(115 184 255 / 0.9));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .marquee {
+    animation: none;
+  }
+}
+
+/* A line of light like the hero's: a faint thread in its colour, with a glow travelling down it. */
+.light-line {
+  background: linear-gradient(
+    to bottom,
+    transparent,
+    color-mix(in srgb, var(--line) 45%, transparent) 20% 80%,
+    transparent
+  );
+}
+
+.light-line::after {
+  content: '';
+  position: absolute;
+  inset-inline: -1px;
+  top: 0;
+  height: 40%;
+  border-radius: 2px;
+  background: linear-gradient(to bottom, transparent, var(--line), transparent);
+  box-shadow: 0 0 10px 1px color-mix(in srgb, var(--line) 55%, transparent);
+  animation: light-pulse var(--pulse, 3.6s) var(--pulse-delay, 0s) cubic-bezier(0.45, 0, 0.55, 1) infinite;
+  transform: translateY(-100%);
+}
+
+@keyframes light-pulse {
+  to {
+    transform: translateY(250%);
+  }
+}
+
+/* The job route's beams: one short bright dash per strand, its halo a little longer and centred on
+   it, travelling the whole strand (lengths are fractions of the strand, which has pathLength 1). */
+.route-pulse-core,
+.route-pulse-halo {
+  animation: var(--pulse-time, 7s) linear var(--pulse-delay, 0s) infinite both;
+}
+
+.route-pulse-core {
+  stroke-dasharray: 0.035 2;
+  animation-name: route-pulse-core;
+}
+
+.route-pulse-halo {
+  stroke-dasharray: 0.06 2;
+  animation-name: route-pulse-halo;
+}
+
+@keyframes route-pulse-core {
+  from {
+    stroke-dashoffset: 0.035;
+  }
+  to {
+    stroke-dashoffset: -1;
+  }
+}
+
+@keyframes route-pulse-halo {
+  from {
+    stroke-dashoffset: 0.0475;
+  }
+  to {
+    stroke-dashoffset: -0.9875;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .route-pulse-core,
+  .route-pulse-halo {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .light-line::after {
+    animation: none;
+    opacity: 0;
+  }
+}
+
+/* Gate intro: hidden before first paint when script runs; the intro reveals them. */
+.js [data-gate-remote],
+.js [data-hero-panel] {
+  opacity: 0;
+}
+
+.js [data-hero-mark] {
+  visibility: hidden;
+}
+
+.js [data-hero-photo] {
+  filter: blur(16px) grayscale(100%);
+  opacity: 0.5;
+}
+
+.js [data-gate-word] {
+  visibility: hidden;
+}

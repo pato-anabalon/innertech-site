@@ -1,0 +1,79 @@
+[
+  {
+    "slug": "beninca",
+    "name": "Beninca",
+    "width": 480,
+    "height": 132,
+    "density": 0.495
+  },
+  {
+    "slug": "bft",
+    "name": "BFT",
+    "width": 150,
+    "height": 115,
+    "density": 0.591
+  },
+  {
+    "slug": "came",
+    "name": "CAME",
+    "width": 334,
+    "height": 96,
+    "density": 0.345
+  },
+  {
+    "slug": "cardin",
+    "name": "Cardin",
+    "width": 278,
+    "height": 121,
+    "density": 0.305
+  },
+  {
+    "slug": "centurion",
+    "name": "Centurion Systems",
+    "width": 348,
+    "height": 192,
+    "density": 0.231
+  },
+  {
+    "slug": "dea",
+    "name": "DEA",
+    "width": 198,
+    "height": 135,
+    "density": 0.627
+  },
+  {
+    "slug": "downee",
+    "name": "Downee",
+    "width": 365,
+    "height": 75,
+    "density": 0.326
+  },
+  {
+    "slug": "faac",
+    "name": "FAAC",
+    "width": 289,
+    "height": 81,
+    "density": 0.403
+  },
+  {
+    "slug": "genius",
+    "name": "Genius",
+    "width": 259,
+    "height": 51,
+    "density": 0.305
+  },
+  {
+    "slug": "mhouse",
+    "name": "Mhouse",
+    "width": 801,
+    "height": 383,
+    "density": 0.278
+  },
+  {
+    "slug": "roger",
+    "name": "Roger Technology",
+    "width": 658,
+    "height": 166,
+    "density": 0.491
+  }
+]

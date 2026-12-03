@@ -1,0 +1,20 @@
+{
+  "metadata": {
+    "title": "Automatización y reparación de portones en Auckland | Innertech Ltd",
+    "description": "Automatización, reparación, mantenimiento de portones y control de acceso en todo Auckland. Residencial y comercial. Cotizaciones gratis en portones y automatización nuevos.",
+    "tagline": "Automatización inteligente, acceso sin esfuerzo"
+  },
+  "common": {
+    "skipToContent": "Saltar al contenido",
+    "callUs": "Llámanos",
+    "getQuote": "Cotización gratis",
+    "language": "Idioma",
+    "servicingAuckland": "Atendemos todo Auckland"
+  },
+  "hero": {
+    "signWarning": "Atención",
+    "signLine": "Si tu portón no cierra como éste,",
+    "signAction": "hablemos",
+    "signSmall": "Innertech Gates · Línea gratuita"
+  }
+}
