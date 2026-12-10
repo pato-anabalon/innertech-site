@@ -1,0 +1,14 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "overused-font",
+        "value": "arial",
+        "createdAt": "2026-12-10T05:21:46.679Z",
+        "reason": "Claude: Arial is the email-safe font stack in the internal lead notification email (src/lib/lead-email.ts), not a site typeface"
+      }
+    ]
+  }
+}

@@ -275,3 +275,16 @@ Patrón: `componente-parte`. Los ids con `<...>` se completan con el slug, id o 
 - `rail-page-hero-phone`
 - `rail-page-hero-photo`
 - `rail-page-main`
+
+## quote-section
+
+- `quote-section`
+- `quote-section-heading`
+- `quote-section-steps`
+- `quote-section-contact`
+- `quote-section-whatsapp`
+
+## quote-form
+
+- `quote-form`
+- `quote-form-submit`

@@ -55,8 +55,9 @@ const nextConfig: NextConfig = {
   async headers() {
     return [{ source: '/:path*', headers: securityHeaders }];
   },
+  // 301 rather than Next's default 308 for permanent redirects: the Google Ads brief asks for 301s.
   async redirects() {
-    return legacyRedirects.map((redirect) => ({ ...redirect, permanent: true }));
+    return legacyRedirects.map((redirect) => ({ ...redirect, statusCode: 301 as const }));
   }
 };
 

@@ -181,5 +181,60 @@
     "signLine": "If your gate doesn't close like this one,",
     "signAction": "let's talk",
     "signSmall": "Innertech Gates · Freephone"
+  },
+  "contact": {
+    "metaTitle": "Contact us and get a free quote, Auckland",
+    "metaDescription": "Ask for a free gate quote or book a repair anywhere in Auckland. Call 0800 860 501, message us on WhatsApp or send the form; we reply within 1 business day.",
+    "heroTitle": "Get a free quote",
+    "heroSentence": "Tell us about your gate. The visit and the quote are free, anywhere in Auckland.",
+    "heroAction": "Send your enquiry",
+    "heading": "Tell us about your gate",
+    "intro": "A few details are enough. Photos and model numbers can come later.",
+    "steps": {
+      "reply": "We get back to you within 1 business day.",
+      "visit": "If it needs a look, we visit, free of charge.",
+      "quote": "You get a clear written quote before any work starts."
+    },
+    "other": "Or reach us directly",
+    "whatsapp": "WhatsApp us"
+  },
+  "quoteForm": {
+    "fields": {
+      "name": "Name",
+      "phone": "Phone",
+      "email": "Email",
+      "suburb": "Suburb",
+      "service": "What do you need?",
+      "message": "Message"
+    },
+    "optional": "(optional)",
+    "choose": "Choose a service",
+    "notSure": "Not sure yet",
+    "messageHint": "What is the gate doing, and what kind of gate and motor is it, if you know?",
+    "submit": "Send enquiry",
+    "sending": "Sending…",
+    "privacy": "We only use your details to reply to this enquiry.",
+    "rateLimited": "You have sent a few enquiries already. Please wait a few minutes, or call us on",
+    "failed": "Your enquiry did not go through. Please try again, or call us on",
+    "errors": {
+      "required": "Please enter your {field}.",
+      "invalid": "Please check your {field}.",
+      "tooLong": "Your {field} is too long.",
+      "service": "Please choose a service."
+    },
+    "fieldNames": {
+      "name": "name",
+      "phone": "phone number",
+      "email": "email address",
+      "suburb": "suburb",
+      "service": "service",
+      "message": "message"
+    }
+  },
+  "thankYou": {
+    "metaTitle": "Thank you",
+    "title": "Thanks, we've received your request.",
+    "sentence": "We'll contact you within 1 business day. Need us sooner? Call {phone}.",
+    "action": "Back to the home page"
   }
 }

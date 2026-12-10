@@ -27,6 +27,11 @@ export const siteConfig = {
     opens: '08:00',
     closes: '16:30'
   },
+  // WhatsApp click-to-chat: the customer service mobile, in international format without + or spaces.
+  whatsapp: {
+    number: '6421860547',
+    message: "Hi Innertech, I'd like help with my gate."
+  },
   social: {
     facebook: 'https://www.facebook.com/innertechltd/',
     instagram: 'https://www.instagram.com/innertech.nz/',

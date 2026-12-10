@@ -6,6 +6,7 @@ import localFont from 'next/font/local';
 import { Analytics } from '@vercel/analytics/next';
 import { SpeedInsights } from '@vercel/speed-insights/next';
 
+import { ClickIdCapture } from '@/components/organisms/click-id-capture';
 import { siteConfig } from '@/data/site';
 import { localeDirection, localeTags, routing } from '@/i18n/routing';
 import '../globals.css';
@@ -59,6 +60,7 @@ export default async function LocaleLayout({ children, params }: LayoutProps<'/[
       </head>
       <body>
         <NextIntlClientProvider>{children}</NextIntlClientProvider>
+        <ClickIdCapture />
         <Analytics />
         <SpeedInsights />
       </body>
