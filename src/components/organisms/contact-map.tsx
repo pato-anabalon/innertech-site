@@ -5,8 +5,9 @@ import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { Mail, Phone } from 'lucide-react';
 import { useTranslations } from 'next-intl';
-import { type CSSProperties, useRef, useSyncExternalStore } from 'react';
+import { useRef, useSyncExternalStore } from 'react';
 
+import { AucklandCoast } from '@/components/atoms/auckland-coast';
 import { buttonClassName } from '@/components/atoms/button-link';
 import { areas } from '@/data/areas';
 import map from '@/data/auckland-map.json';
@@ -14,10 +15,6 @@ import { siteConfig } from '@/data/site';
 import { Link } from '@/i18n/navigation';
 
 gsap.registerPlugin(ScrollTrigger, useGSAP);
-
-// The coastlines that carry a travelling pulse of light (the longest ones), and their colours.
-const PULSED = 8;
-const COLOURS = ['#73b8ff', '#f68a21', '#2e6bff', '#9daed8'];
 
 // Zones whose name sits to the left of their point, where the right would run into a neighbour.
 const labelLeft = new Set(['west-auckland']);
@@ -115,43 +112,13 @@ export function ContactMap() {
           <div
             data-testid="contact-map-map"
             data-contact-map
+            role="group"
+            aria-label={`${t('nav.areas')}. ${map.credit}`}
+            title={map.credit}
             className="relative mx-auto w-full max-w-[min(100%,calc(78svh*1000/1435))]"
             style={{ aspectRatio: `${map.width} / ${map.height}` }}
           >
-            <svg
-              aria-hidden="true"
-              viewBox={`0 0 ${map.width} ${map.height}`}
-              className="absolute inset-0 size-full overflow-visible"
-              fill="none"
-              strokeLinecap="round"
-              strokeLinejoin="round"
-            >
-              <g stroke="#73b8ff" strokeWidth={7} opacity={0.1}>
-                {map.coast.map((d, index) => (
-                  <path key={index} d={d} />
-                ))}
-              </g>
-              <g stroke="#73b8ff" strokeWidth={1.6} opacity={0.6}>
-                {map.coast.map((d, index) => (
-                  <path key={index} data-coast d={d} pathLength={1} strokeDasharray={1} />
-                ))}
-              </g>
-              {map.coast.slice(0, PULSED).map((d, index) => (
-                <g
-                  key={index}
-                  stroke={COLOURS[index % COLOURS.length]}
-                  style={
-                    {
-                      '--pulse-time': `${9 + ((index * 2.3) % 6)}s`,
-                      '--pulse-delay': `${-((index * 3.1) % 9)}s`
-                    } as CSSProperties
-                  }
-                >
-                  <path d={d} className="route-pulse-halo" strokeWidth={8} opacity={0.35} pathLength={1} />
-                  <path d={d} className="route-pulse-core" strokeWidth={2.4} pathLength={1} />
-                </g>
-              ))}
-            </svg>
+            <AucklandCoast />
 
             <ul data-testid="contact-map-zones" aria-label={t('home.areasHeading')}>
               {map.zones.map((zone) => {
@@ -204,7 +171,6 @@ export function ContactMap() {
               </li>
             ))}
           </ul>
-          <p className="mt-6 text-center text-[0.75rem] text-paper/50">{map.credit}</p>
         </div>
 
         {/* The card. */}

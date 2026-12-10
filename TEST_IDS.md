@@ -231,6 +231,12 @@ Patrón: `componente-parte`. Los ids con `<...>` se completan con el slug, id o 
 - `mega-menu-link-<slug>`
 - `mega-menu-all-<key>`
 
+## areas-map
+
+- `areas-map`
+- `areas-map-zone-<slug>`
+- `areas-map-project-<slug>`
+
 ## mobile-menu
 
 - `mobile-menu`

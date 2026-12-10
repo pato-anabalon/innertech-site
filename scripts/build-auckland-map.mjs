@@ -1,5 +1,6 @@
 // Builds the Auckland map used by the contact section (and, later, the Areas menu): the coastline
-// from Orewa to Pukekohe as simplified SVG paths, and a point for each service zone.
+// from Orewa to Pukekohe as simplified SVG paths, a point for each service zone, and a point for
+// each suburb with a featured case study.
 //
 // Coastline: OpenStreetMap contributors (ODbL), fetched from the Overpass API.
 // Writes src/data/auckland-map.json. Run with: npm run map:build
@@ -24,6 +25,15 @@ const zones = {
   'south-auckland': [-36.99, 174.875],
   drury: [-37.1, 174.95],
   pukekohe: [-37.2, 174.9]
+};
+
+// Suburbs where a featured case study stands (src/data/projects.ts), shown as points in the Areas menu.
+const places = {
+  Kohimarama: [-36.857, 174.838],
+  Epsom: [-36.888, 174.772],
+  Manurewa: [-37.02, 174.895],
+  Bombay: [-37.18, 174.99],
+  Māngere: [-36.968, 174.8]
 };
 
 const [south, west, north, east] = BOUNDS;
@@ -112,6 +122,10 @@ const map = {
   zones: Object.entries(zones).map(([slug, point]) => {
     const [x, y] = project(point);
     return { slug, x: round(x), y: round(y) };
+  }),
+  places: Object.entries(places).map(([name, point]) => {
+    const [x, y] = project(point);
+    return { name, x: round(x), y: round(y) };
   })
 };
 

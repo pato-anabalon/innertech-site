@@ -135,8 +135,8 @@ export function HomeView() {
             <Link href="/contact-us" className={buttonClassName('accent')}>
               {t('common.getQuote')}
             </Link>
-            <a href={phones.office.href} className="tabular font-semibold underline underline-offset-4">
-              {t('common.callUs')} {phones.office.display}
+            <a href={phones.freephone.href} className="tabular font-semibold underline underline-offset-4">
+              {t('common.callUs')} {phones.freephone.display}
             </a>
           </>
         }

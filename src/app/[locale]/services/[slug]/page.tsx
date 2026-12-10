@@ -117,8 +117,8 @@ export default function ServicePage({ params }: PageProps<'/[locale]/services/[s
             <Link href={action.href} className={buttonClassName('accent')}>
               {action.label}
             </Link>
-            <a href={phones.office.href} className="tabular font-semibold underline underline-offset-4">
-              {t('common.callUs')} {phones.office.display}
+            <a href={phones.freephone.href} className="tabular font-semibold underline underline-offset-4">
+              {t('common.callUs')} {phones.freephone.display}
             </a>
           </>
         }

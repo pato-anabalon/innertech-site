@@ -15,7 +15,7 @@ export type MenuPanel = {
   key: MenuKey;
   allHref: string;
   links: MenuLink[];
-  // Long lists (the eight areas) sit in two columns so the cards stay on screen.
+  // A long list can sit in two columns so the cards stay on screen.
   columns: 1 | 2;
   cards: MenuCard[];
 };
@@ -72,7 +72,7 @@ export const buildMenuPanels = (locale: Locale, aboutLabels: Record<AboutLinkId,
   {
     key: 'areas',
     allHref: '/areas',
-    columns: 2,
+    columns: 1,
     links: areas.map((area) => ({ id: area.slug, href: `/areas/${area.slug}`, label: area.name })),
     cards: [2, 3, 4].map(caseStudy)
   },

@@ -120,7 +120,7 @@ export function SiteRail({ action }: SiteRailProps) {
     }
   };
 
-  const office = siteConfig.phones.office;
+  const phone = siteConfig.phones.freephone;
 
   return (
     <header
@@ -174,9 +174,9 @@ export function SiteRail({ action }: SiteRailProps) {
           </span>
           <a
             data-testid="site-rail-call-button"
-            href={office.href}
+            href={phone.href}
             className="inline-flex size-11 shrink-0 items-center justify-center rounded-full bg-orange text-ink lg:hidden"
-            aria-label={`${t('common.callUs')} ${office.display}`}
+            aria-label={`${t('common.callUs')} ${phone.display}`}
           >
             <Phone className="size-5" aria-hidden="true" />
           </a>
