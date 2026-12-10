@@ -22,6 +22,8 @@ export type TrustFigure = {
 type TrustStripProps = {
   heading: string;
   figures: TrustFigure[];
+  // A line of plain facts under the figures (who owns the business, where it works).
+  note?: string;
 };
 
 const format = (value: number, decimals = 0) => value.toFixed(decimals);
@@ -36,7 +38,7 @@ const lines: CSSProperties[] = [
 // The proof under the hero, in four figures. The page is written with the final numbers, so
 // they read correctly without script; with motion allowed, the figures rise in one after another
 // and each number counts up to its value, the stars landing as the rating arrives.
-export function TrustStrip({ heading, figures }: TrustStripProps) {
+export function TrustStrip({ heading, figures, note }: TrustStripProps) {
   const scope = useRef<HTMLElement>(null);
 
   useGSAP(
@@ -176,6 +178,15 @@ export function TrustStrip({ heading, figures }: TrustStripProps) {
             );
           })}
         </ul>
+        {note && (
+          <p
+            data-testid="trust-strip-note"
+            className="mt-12 flex items-center gap-3 text-[length:var(--text-small)] font-semibold text-slate lg:mt-16"
+          >
+            <span aria-hidden="true" className="size-1.5 shrink-0 rounded-full bg-orange" />
+            {note}
+          </p>
+        )}
       </div>
     </section>
   );

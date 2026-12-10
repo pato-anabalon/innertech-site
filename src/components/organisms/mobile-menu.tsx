@@ -31,7 +31,7 @@ export function MobileMenu({ id, open, onClose, panels }: MobileMenuProps) {
   const t = useTranslations();
   const scope = useRef<HTMLDivElement>(null);
   const shown = useRef(false);
-  const office = siteConfig.phones.office;
+  const phone = siteConfig.phones.freephone;
 
   // Every case study once, in the order the panels show them.
   const cards = panels
@@ -154,12 +154,12 @@ export function MobileMenu({ id, open, onClose, panels }: MobileMenuProps) {
         <LocaleSwitcher className="text-[length:var(--text-small)]" />
         <a
           data-testid="mobile-menu-call"
-          href={office.href}
-          aria-label={`${t('common.callUs')} ${office.display}`}
+          href={phone.href}
+          aria-label={`${t('common.callUs')} ${phone.display}`}
           className={buttonClassName('glass', 'tabular w-full gap-2.5')}
         >
           <Phone aria-hidden="true" className="size-4" />
-          {office.display}
+          {phone.display}
         </a>
       </div>
     </div>

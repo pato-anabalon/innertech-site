@@ -7,6 +7,7 @@ import { useTranslations } from 'next-intl';
 import { useRef, useState, type PointerEvent } from 'react';
 
 import { MenuCard } from '@/components/molecules/menu-card';
+import { AreasMap } from '@/components/organisms/areas-map';
 import { Link } from '@/i18n/navigation';
 import type { MenuKey, MenuPanel } from '@/lib/site-menu';
 
@@ -20,7 +21,7 @@ type MegaMenuProps = {
 };
 
 // Desktop menu. The open section drops down over the right half of the screen (at least 680px) with its
-// links and three case studies; the rest of the page dims, and the close button follows the pointer
+// links and three case studies (Areas sets its links beside a map of Auckland instead); the rest of the page dims, and the close button follows the pointer
 // across the dimmed side, going back to its corner when the pointer returns to the menu.
 export function MegaMenu({ panels, active, onClose, panelId }: MegaMenuProps) {
   const t = useTranslations();
@@ -31,6 +32,8 @@ export function MegaMenu({ panels, active, onClose, panelId }: MegaMenuProps) {
   const follow = useRef<{ x: gsap.QuickToFunc; y: gsap.QuickToFunc } | null>(null);
   // The last section opened stays on the panel while it closes, so it never slides away empty.
   const [displayed, setDisplayed] = useState(active);
+  // The zone lit on the Areas map, from its point or its name in the list.
+  const [hotArea, setHotArea] = useState<string | null>(null);
 
   if (active && active !== displayed) {
     setDisplayed(active);
@@ -164,7 +167,11 @@ export function MegaMenu({ panels, active, onClose, panelId }: MegaMenuProps) {
             data-mega-section={panel.key}
             hidden={panel.key !== (active ?? displayed)}
             aria-label={t(`nav.${panel.key}`)}
-            className="flex h-full flex-col"
+            className={
+              panel.key === 'areas'
+                ? 'grid h-full grid-cols-[minmax(0,1fr)_minmax(0,1.2fr)] gap-10'
+                : 'flex h-full flex-col'
+            }
           >
             {/* The links take what height is left and scroll on a short screen, so the case studies
                 always stand at the same distance from the foot of the panel in every section. */}
@@ -176,7 +183,15 @@ export function MegaMenu({ panels, active, onClose, panelId }: MegaMenuProps) {
                       data-testid={`mega-menu-link-${link.id}`}
                       href={link.href}
                       onClick={onClose}
-                      className="group font-heading flex min-h-12 items-center justify-between gap-6 py-1.5 text-[length:var(--text-statement)] leading-tight font-semibold tracking-[-0.01em] transition-colors duration-200 hover:text-royal"
+                      {...(panel.key === 'areas' && {
+                        onPointerEnter: () => setHotArea(link.id),
+                        onPointerLeave: () => setHotArea(null),
+                        onFocus: () => setHotArea(link.id),
+                        onBlur: () => setHotArea(null)
+                      })}
+                      className={`group font-heading flex min-h-12 items-center justify-between gap-6 py-1.5 text-[length:var(--text-statement)] leading-tight font-semibold tracking-[-0.01em] transition-colors duration-200 hover:text-royal ${
+                        hotArea === link.id ? 'text-royal' : ''
+                      }`}
                     >
                       {link.label}
                       <ChevronRight
@@ -201,28 +216,39 @@ export function MegaMenu({ panels, active, onClose, panelId }: MegaMenuProps) {
                     className="size-4 transition-transform duration-300 group-hover:translate-x-1"
                   />
                 </Link>
+                {panel.key === 'areas' && (
+                  <p className="mt-6 text-[length:var(--text-small)] font-semibold text-slate">
+                    {t('common.servicingAuckland')}
+                  </p>
+                )}
               </div>
             </div>
 
-            <div className="shrink-0 pt-10">
-              <p data-mega-item className="mb-4 text-[length:var(--text-small)] font-semibold text-slate">
-                {t('nav.caseStudies')}
-              </p>
-              <ul className="grid grid-cols-3 gap-3">
-                {panel.cards.map((card, index) => (
-                  <li key={card.id} data-mega-item className="flex">
-                    <MenuCard
-                      card={card}
-                      index={index}
-                      label={t('nav.caseStudy')}
-                      sizes="(min-width: 1360px) 15vw, 210px"
-                      onNavigate={onClose}
-                      className="w-full"
-                    />
-                  </li>
-                ))}
-              </ul>
-            </div>
+            {panel.key === 'areas' ? (
+              <div data-mega-item className="min-h-0">
+                <AreasMap hot={hotArea} onHot={setHotArea} onNavigate={onClose} />
+              </div>
+            ) : (
+              <div className="shrink-0 pt-10">
+                <p data-mega-item className="mb-4 text-[length:var(--text-small)] font-semibold text-slate">
+                  {t('nav.caseStudies')}
+                </p>
+                <ul className="grid grid-cols-3 gap-3">
+                  {panel.cards.map((card, index) => (
+                    <li key={card.id} data-mega-item className="flex">
+                      <MenuCard
+                        card={card}
+                        index={index}
+                        label={t('nav.caseStudy')}
+                        sizes="(min-width: 1360px) 15vw, 210px"
+                        onNavigate={onClose}
+                        className="w-full"
+                      />
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            )}
           </section>
         ))}
       </div>

@@ -27,6 +27,16 @@ export const siteConfig = {
     opens: '08:00',
     closes: '16:30'
   },
+  // Google tag destinations from the Google Ads brief (public IDs, safe to ship in the page).
+  google: {
+    ads: 'AW-10971269365',
+    analytics: 'G-1E9226CCXM'
+  },
+  // WhatsApp click-to-chat: the customer service mobile, in international format without + or spaces.
+  whatsapp: {
+    number: '6421860547',
+    message: "Hi Innertech, I'd like help with my gate."
+  },
   social: {
     facebook: 'https://www.facebook.com/innertechltd/',
     instagram: 'https://www.instagram.com/innertech.nz/',

@@ -30,7 +30,7 @@ export function SymptomChecker({ initialSymptom }: SymptomCheckerProps) {
   const locale = useLocale() as Locale;
   const [selected, setSelected] = useState(initialSymptom ?? symptoms[0].id);
   const hoverTimer = useRef<number | undefined>(undefined);
-  const office = siteConfig.phones.office;
+  const phone = siteConfig.phones.freephone;
 
   useEffect(() => () => window.clearTimeout(hoverTimer.current), []);
 
@@ -190,12 +190,12 @@ export function SymptomChecker({ initialSymptom }: SymptomCheckerProps) {
                       </Link>
                       <a
                         data-testid={open ? 'symptom-checker-call' : undefined}
-                        href={office.href}
-                        aria-label={`${tc('callUs')} ${office.display}`}
+                        href={phone.href}
+                        aria-label={`${tc('callUs')} ${phone.display}`}
                         className={buttonClassName('outline', 'tabular gap-2.5')}
                       >
                         <Phone aria-hidden="true" className="size-4" strokeWidth={2} />
-                        {office.display}
+                        {phone.display}
                       </a>
                     </div>
                   </div>

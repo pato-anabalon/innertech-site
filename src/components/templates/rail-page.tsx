@@ -25,7 +25,7 @@ type RailPageProps = {
 // the gate standing over the whole of it, then the page.
 export function RailPage({ title, sentence, action, children }: RailPageProps) {
   const t = useTranslations('common');
-  const office = siteConfig.phones.office;
+  const phone = siteConfig.phones.freephone;
 
   return (
     <div data-testid="rail-page" className="relative">
@@ -79,12 +79,12 @@ export function RailPage({ title, sentence, action, children }: RailPageProps) {
               </Link>
               <a
                 data-testid="rail-page-hero-phone"
-                href={office.href}
-                aria-label={`${t('callUs')} ${office.display}`}
+                href={phone.href}
+                aria-label={`${t('callUs')} ${phone.display}`}
                 className={buttonClassName('outline', 'tabular gap-2.5')}
               >
                 <Phone aria-hidden="true" className="size-4" strokeWidth={2} />
-                {office.display}
+                {phone.display}
               </a>
             </div>
           </div>

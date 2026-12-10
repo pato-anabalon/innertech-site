@@ -13,7 +13,8 @@
     "test:coverage": "jest --coverage",
     "media:process": "node scripts/process-media.mjs",
     "brands:process": "node scripts/process-brand-logos.mjs",
-    "map:build": "node scripts/build-auckland-map.mjs"
+    "map:build": "node scripts/build-auckland-map.mjs",
+    "legal:build": "python3 scripts/build-legal.py"
   },
   "dependencies": {
     "@fontsource-variable/red-hat-text": "^5.3.0",

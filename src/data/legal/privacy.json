@@ -1,0 +1,341 @@
+{
+  "title": "INNERTECH GATES – PRIVACY AND COOKIES POLICY",
+  "updated": "Last updated: September, 2026",
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "1. Our Commitment to Privacy",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Innertech Ltd, trading as Innertech Gates, respects your privacy and is committed to handling personal information responsibly."
+        },
+        {
+          "type": "text",
+          "text": "We collect, use, store and disclose personal information in accordance with the Privacy Act 2020 and other applicable New Zealand laws."
+        }
+      ]
+    },
+    {
+      "id": "section-2",
+      "heading": "2. Information We May Collect",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "We may collect personal information including:"
+        },
+        {
+          "type": "heading",
+          "text": "Contact information"
+        },
+        {
+          "type": "list",
+          "items": ["name;", "address;", "email address;", "telephone number;", "business name."]
+        },
+        {
+          "type": "heading",
+          "text": "Service information"
+        },
+        {
+          "type": "list",
+          "items": [
+            "property address;",
+            "gate and automation system details;",
+            "service history;",
+            "photographs of gates or equipment;",
+            "access requirements;",
+            "technical information relating to equipment installed or serviced."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Transaction information"
+        },
+        {
+          "type": "list",
+          "items": ["quotations;", "invoices;", "payment records;", "account information;", "purchase history."]
+        },
+        {
+          "type": "heading",
+          "text": "Website information"
+        },
+        {
+          "type": "text",
+          "text": "When you use our website, we may collect information such as:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "IP address;",
+            "browser type;",
+            "device information;",
+            "pages visited;",
+            "time spent on the website;",
+            "referring website; and",
+            "other website usage information."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-3",
+      "heading": "3. Why We Collect Information",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "We may collect and use personal information to:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "respond to enquiries;",
+            "prepare quotations;",
+            "provide goods and services;",
+            "schedule appointments;",
+            "carry out servicing and repairs;",
+            "process payments;",
+            "manage customer accounts;",
+            "communicate with customers;",
+            "administer warranties;",
+            "maintain service records;",
+            "recover unpaid debts;",
+            "comply with legal obligations;",
+            "improve our services and website; and",
+            "send marketing communications where permitted by law."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-4",
+      "heading": "4. Service Records",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Because gate automation systems often require ongoing servicing, maintenance, fault diagnosis and warranty support, Innertech may retain records relating to:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "equipment supplied;",
+            "equipment installed;",
+            "technical configurations;",
+            "service history;",
+            "repairs;",
+            "maintenance;",
+            "replacement components; and",
+            "photographs of work undertaken."
+          ]
+        },
+        {
+          "type": "text",
+          "text": "These records may assist us in providing future services."
+        }
+      ]
+    },
+    {
+      "id": "section-5",
+      "heading": "5. Credit and Debt Collection",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Where you apply for credit or fail to pay amounts owed to us, we may collect, use or disclose relevant information for the purposes of:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "assessing creditworthiness;",
+            "enforcing contractual obligations;",
+            "recovering debts; and",
+            "engaging professional advisers, debt collection agencies or legal representatives."
+          ]
+        },
+        {
+          "type": "text",
+          "text": "We will only do so where permitted by applicable law."
+        }
+      ]
+    },
+    {
+      "id": "section-6",
+      "heading": "6. Disclosure of Information",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "We may disclose personal information to third parties where reasonably necessary to provide our services."
+        },
+        {
+          "type": "text",
+          "text": "This may include:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "employees and contractors;",
+            "suppliers;",
+            "manufacturers;",
+            "payment providers;",
+            "IT service providers;",
+            "professional advisers;",
+            "debt collection agencies;",
+            "insurers; and",
+            "government authorities where required by law."
+          ]
+        },
+        {
+          "type": "text",
+          "text": "We do not sell personal information to third parties."
+        }
+      ]
+    },
+    {
+      "id": "section-7",
+      "heading": "7. Payment Information",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Payments made through our website may be processed by third-party payment providers."
+        },
+        {
+          "type": "text",
+          "text": "Innertech does not intentionally collect or retain full credit card numbers or sensitive payment credentials unless specifically required and securely handled through an approved payment system."
+        },
+        {
+          "type": "text",
+          "text": "Customers should review the privacy policies of third-party payment providers where applicable."
+        }
+      ]
+    },
+    {
+      "id": "section-8",
+      "heading": "8. Cookies",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Our website may use cookies and similar technologies."
+        },
+        {
+          "type": "text",
+          "text": "Cookies may be used to:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "improve website functionality;",
+            "remember preferences;",
+            "analyse website traffic;",
+            "understand how visitors use our website; and",
+            "improve our services and marketing."
+          ]
+        },
+        {
+          "type": "text",
+          "text": "You can usually manage or disable cookies through your browser settings."
+        },
+        {
+          "type": "text",
+          "text": "However, disabling cookies may affect the functionality of some parts of the website."
+        }
+      ]
+    },
+    {
+      "id": "section-9",
+      "heading": "9. Marketing Communications",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Where permitted by law, we may send you information about:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "servicing;",
+            "maintenance programmes;",
+            "new products;",
+            "automation upgrades;",
+            "promotions; and",
+            "other Innertech services."
+          ]
+        },
+        {
+          "type": "text",
+          "text": "You may unsubscribe from marketing communications at any time."
+        }
+      ]
+    },
+    {
+      "id": "section-10",
+      "heading": "10. Security",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "We take reasonable steps to protect personal information against:"
+        },
+        {
+          "type": "list",
+          "items": ["loss;", "misuse;", "unauthorised access;", "modification; and", "disclosure."]
+        },
+        {
+          "type": "text",
+          "text": "However, no internet transmission or electronic storage system is completely secure."
+        }
+      ]
+    },
+    {
+      "id": "section-11",
+      "heading": "11. Access and Correction",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "You may request access to personal information we hold about you."
+        },
+        {
+          "type": "text",
+          "text": "You may also request correction of information that you believe is inaccurate."
+        },
+        {
+          "type": "text",
+          "text": "Requests should be directed to:"
+        },
+        {
+          "type": "text",
+          "text": "Privacy Officer\nInnertech Ltd t/a Innertech Gates\noffice@innertech.co.nz"
+        }
+      ]
+    },
+    {
+      "id": "section-12",
+      "heading": "12. Retention of Information",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "We retain personal information only for as long as reasonably necessary for:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "providing services;",
+            "maintaining business and technical records;",
+            "administering warranties;",
+            "complying with legal obligations; and",
+            "resolving disputes."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-13",
+      "heading": "13. Changes to this Policy",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "We may update this Privacy Policy from time to time."
+        },
+        {
+          "type": "text",
+          "text": "The current version will be published on our website."
+        }
+      ]
+    }
+  ]
+}

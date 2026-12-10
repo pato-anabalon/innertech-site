@@ -7,11 +7,11 @@ const withNextIntl = createNextIntlPlugin('./src/i18n/request.ts');
 
 const isProduction = process.env.NODE_ENV === 'production';
 
-const googleTagScriptSources = 'https://www.googletagmanager.com';
+const googleTagScriptSources = 'https://www.googletagmanager.com https://*.googletagmanager.com';
 const googleTagConnectSources =
-  'https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://www.google.com https://www.googleadservices.com https://googleads.g.doubleclick.net';
+  'https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://www.google.com https://www.google.co.nz https://www.googleadservices.com https://googleads.g.doubleclick.net https://*.g.doubleclick.net';
 const googleTagImageSources =
-  'https://www.google-analytics.com https://www.googletagmanager.com https://www.google.com https://www.google.co.nz https://www.googleadservices.com https://googleads.g.doubleclick.net';
+  'https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com https://*.googletagmanager.com https://www.google.com https://www.google.co.nz https://www.googleadservices.com https://googleads.g.doubleclick.net https://*.g.doubleclick.net';
 const blobSources = 'https://*.public.blob.vercel-storage.com';
 
 const contentSecurityPolicy = [
@@ -55,8 +55,9 @@ const nextConfig: NextConfig = {
   async headers() {
     return [{ source: '/:path*', headers: securityHeaders }];
   },
+  // 301 rather than Next's default 308 for permanent redirects: the Google Ads brief asks for 301s.
   async redirects() {
-    return legacyRedirects.map((redirect) => ({ ...redirect, permanent: true }));
+    return legacyRedirects.map((redirect) => ({ ...redirect, statusCode: 301 as const }));
   }
 };
 

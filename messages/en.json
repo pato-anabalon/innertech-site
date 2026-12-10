@@ -124,6 +124,7 @@
     "faqAsk": "Ask a question",
     "faqDone": "That covers the common ones. Anything else, give us a call and talk to the team.",
     "facts": {
+      "owned": "New Zealand owned and operated",
       "hours": "Monday to Friday, 8:00am to 4:30pm",
       "area": "All of Auckland, Orewa to Pukekohe",
       "afterHours": "After hours and emergencies: {phone}"
@@ -181,5 +182,101 @@
     "signLine": "If your gate doesn't close like this one,",
     "signAction": "let's talk",
     "signSmall": "Innertech Gates · Freephone"
+  },
+  "contact": {
+    "metaTitle": "Contact us and get a free quote, Auckland",
+    "metaDescription": "Ask for a free gate quote or book a repair anywhere in Auckland. Call 0800 860 501, message us on WhatsApp or send the form; we reply within 1 business day.",
+    "heroTitle": "Get a free quote",
+    "heroSentence": "Tell us about your gate. The visit and the quote are free, anywhere in Auckland.",
+    "heroAction": "Send your enquiry",
+    "heading": "Tell us about your gate",
+    "intro": "A few details are enough. Photos and model numbers can come later.",
+    "steps": {
+      "reply": "We get back to you within 1 business day.",
+      "visit": "If it needs a look, we visit, free of charge.",
+      "quote": "You get a clear written quote before any work starts."
+    },
+    "other": "Or reach us directly",
+    "whatsapp": "WhatsApp us"
+  },
+  "quoteForm": {
+    "fields": {
+      "name": "Name",
+      "phone": "Phone",
+      "email": "Email",
+      "suburb": "Suburb",
+      "service": "What do you need?",
+      "message": "Message"
+    },
+    "optional": "(optional)",
+    "choose": "Choose a service",
+    "notSure": "Not sure yet",
+    "messageHint": "What is the gate doing, and what kind of gate and motor is it, if you know?",
+    "submit": "Send enquiry",
+    "sending": "Sending…",
+    "privacy": "We only use your details to reply to this enquiry.",
+    "rateLimited": "You have sent a few enquiries already. Please wait a few minutes, or call us on",
+    "failed": "Your enquiry did not go through. Please try again, or call us on",
+    "errors": {
+      "required": "Please enter your {field}.",
+      "invalid": "Please check your {field}.",
+      "tooLong": "Your {field} is too long.",
+      "service": "Please choose a service."
+    },
+    "fieldNames": {
+      "name": "name",
+      "phone": "phone number",
+      "email": "email address",
+      "suburb": "suburb",
+      "service": "service",
+      "message": "message"
+    }
+  },
+  "thankYou": {
+    "metaTitle": "Thank you",
+    "title": "Thanks, we've received your request.",
+    "sentence": "We'll contact you within 1 business day. Need us sooner? Call {phone}.",
+    "action": "Back to the home page"
+  },
+  "consent": {
+    "label": "Cookie choice",
+    "text": "We use cookies to measure visits and how our Google ads perform. You can accept or reject them.",
+    "more": "Privacy policy",
+    "accept": "Accept",
+    "reject": "Reject",
+    "settings": "Cookie settings"
+  },
+  "legal": {
+    "index": "On this page",
+    "englishOnly": "This document is available in English only. The English version is the one that applies.",
+    "privacy": {
+      "title": "Privacy and cookies policy",
+      "description": "How Innertech Ltd, trading as Innertech Gates, collects, uses and protects personal information, and how this website uses cookies."
+    },
+    "websiteTerms": {
+      "title": "Website terms of use",
+      "description": "The terms for using the Innertech Gates website, operated by Innertech Ltd, trading as Innertech Gates."
+    },
+    "termsOfTrade": {
+      "title": "Terms and conditions of trade",
+      "description": "The terms on which Innertech Ltd, trading as Innertech Gates, supplies gate automation, repairs, servicing and related goods and services."
+    }
+  },
+  "areas": {
+    "metaTitle": "Gate Automation & Repairs Across Auckland",
+    "metaDescription": "Gate automation, repairs and servicing in every part of Auckland, from Orewa and Silverdale to Drury and Pukekohe. Find your area and get a free quote.",
+    "heroTitle": "Gates across Auckland",
+    "heroSentence": "From Orewa and Silverdale to Drury and Pukekohe, we automate, repair and service gates in every part of Auckland.",
+    "listHeading": "Find your area",
+    "listIntro": "Eight zones, one team. Pick yours to see the suburbs we cover and the work we've done nearby."
+  },
+  "area": {
+    "focusHeading": "Gates in {area}",
+    "suburbs": "Suburbs we cover",
+    "notListed": "Not on the list? We cover the rest of Auckland too.",
+    "servicesHeading": "What we do in {area}",
+    "workHeading": "Recent work in {area}",
+    "coverQuestion": "Do you work in {area}?",
+    "coverAnswer": "Yes. We cover all of {area}, including {suburbs}, and the rest of Auckland."
   }
 }

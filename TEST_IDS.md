@@ -133,6 +133,7 @@ Patrón: `componente-parte`. Los ids con `<...>` se completan con el slug, id o 
 ## trust-strip
 
 - `trust-strip`
+- `trust-strip-note`
 - `trust-strip-figure-<years|google|builderscrack|brands>`
 - `trust-strip-value-<years|google|builderscrack|brands>`
 - `trust-strip-label-<years|google|builderscrack|brands>`
@@ -231,6 +232,12 @@ Patrón: `componente-parte`. Los ids con `<...>` se completan con el slug, id o 
 - `mega-menu-link-<slug>`
 - `mega-menu-all-<key>`
 
+## areas-map
+
+- `areas-map`
+- `areas-map-zone-<slug>`
+- `areas-map-project-<slug>`
+
 ## mobile-menu
 
 - `mobile-menu`
@@ -269,3 +276,50 @@ Patrón: `componente-parte`. Los ids con `<...>` se completan con el slug, id o 
 - `rail-page-hero-phone`
 - `rail-page-hero-photo`
 - `rail-page-main`
+
+## quote-section
+
+- `quote-section`
+- `quote-section-heading`
+- `quote-section-steps`
+- `quote-section-contact`
+- `quote-section-whatsapp`
+
+## quote-form
+
+- `quote-form`
+- `quote-form-submit`
+
+## consent-banner
+
+- `consent-banner`
+- `consent-banner-accept`
+- `consent-banner-reject`
+- `cookie-settings-button`
+
+## legal-page
+
+- `legal-page`
+- `legal-page-title`
+- `legal-page-main`
+- `legal-page-index`
+- `legal-page-document`
+- `legal-page-language-note`
+
+## area-focus
+
+- `area-focus`
+- `area-focus-heading`
+- `area-focus-suburbs`
+
+## area-services
+
+- `area-services`
+- `area-services-heading`
+- `area-services-link-<slug>`
+
+## area-list
+
+- `area-list`
+- `area-list-heading`
+- `area-list-link-<slug>`
