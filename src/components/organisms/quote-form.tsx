@@ -8,6 +8,7 @@ import { services } from '@/data/services';
 import { siteConfig } from '@/data/site';
 import type { Locale } from '@/i18n/locales';
 import { useRouter } from '@/i18n/navigation';
+import { setLeadUserData, track } from '@/lib/analytics';
 import { storedClickIds } from '@/lib/click-ids';
 import { saveLead } from '@/lib/lead-handoff';
 import { pick } from '@/lib/localized';
@@ -74,7 +75,10 @@ export function QuoteForm({ formName = 'quote_request', defaultService = '' }: Q
       });
 
       if (response.ok) {
-        saveLead({ formName, email: checked.data.email, phone: checked.data.phone });
+        const lead = { email: checked.data.email, phone: checked.data.phone };
+        setLeadUserData(lead);
+        track('generate_lead', { form_name: formName });
+        saveLead({ formName, ...lead });
         router.push('/thank-you');
         return;
       }

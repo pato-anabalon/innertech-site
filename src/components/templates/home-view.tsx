@@ -3,6 +3,7 @@ import { useLocale, useTranslations } from 'next-intl';
 import { buttonClassName } from '@/components/atoms/button-link';
 import { BrandStream } from '@/components/organisms/brand-stream';
 import { ContactMap } from '@/components/organisms/contact-map';
+import { JsonLd } from '@/components/atoms/json-ld';
 import { FaqChat } from '@/components/organisms/faq-chat';
 import { JobRoute } from '@/components/organisms/job-route';
 import { ProjectBento, type BentoItem } from '@/components/organisms/project-bento';
@@ -20,12 +21,15 @@ import { siteConfig } from '@/data/site';
 import type { Locale } from '@/i18n/locales';
 import { Link } from '@/i18n/navigation';
 import { pick } from '@/lib/localized';
+import { faqSchema } from '@/lib/structured-data';
 
 // The home page body.
 export function HomeView() {
   const t = useTranslations();
   const locale = useLocale() as Locale;
   const { phones } = siteConfig;
+
+  const faqItems = faqs.map((faq) => ({ question: pick(faq.question, locale), answer: pick(faq.answer, locale) }));
 
   const projectItems: BentoItem[] = featuredProjects.map((project) => ({
     slug: project.slug,
@@ -53,6 +57,7 @@ export function HomeView() {
     >
       <TrustStrip
         heading={t('home.trust.heading')}
+        note={`${t('home.facts.owned')} · ${t('common.servicingAuckland')}`}
         figures={[
           { id: 'years', value: new Date().getFullYear() - siteConfig.foundedYear, label: t('home.trust.years') },
           {
@@ -120,6 +125,7 @@ export function HomeView() {
         intro={t('home.faqIntro')}
         status={t('home.faqStatus')}
         facts={[
+          t('home.facts.owned'),
           t('home.facts.hours'),
           t('home.facts.area'),
           <>
@@ -129,7 +135,7 @@ export function HomeView() {
             </a>
           </>
         ]}
-        items={faqs.map((faq) => ({ question: pick(faq.question, locale), answer: pick(faq.answer, locale) }))}
+        items={faqItems}
         actions={
           <>
             <Link href="/contact-us" className={buttonClassName('accent')}>
@@ -142,6 +148,7 @@ export function HomeView() {
         }
         backdrop="kohimarama-sliding-gate"
       />
+      <JsonLd data={faqSchema(faqItems)} />
 
       <BrandStream
         heading={t('home.brandsHeading')}

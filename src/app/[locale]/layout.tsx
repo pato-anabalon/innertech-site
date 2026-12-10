@@ -6,9 +6,15 @@ import localFont from 'next/font/local';
 import { Analytics } from '@vercel/analytics/next';
 import { SpeedInsights } from '@vercel/speed-insights/next';
 
+import { JsonLd } from '@/components/atoms/json-ld';
 import { ClickIdCapture } from '@/components/organisms/click-id-capture';
+import { ConsentBanner } from '@/components/organisms/consent-banner';
+import { GoogleTag } from '@/components/organisms/google-tag';
+import { LinkTracker } from '@/components/organisms/link-tracker';
 import { siteConfig } from '@/data/site';
 import { localeDirection, localeTags, routing } from '@/i18n/routing';
+import { businessSchema } from '@/lib/structured-data';
+import { trackingDebug, trackingEnabled } from '@/lib/tracking-config';
 import '../globals.css';
 
 // Conthrax (Typodermic), the face of the Innertech wordmark. Web licence pending: see AGENTS.md.
@@ -34,7 +40,12 @@ export async function generateMetadata({ params }: LayoutProps<'/[locale]'>): Pr
       template: `%s | ${siteConfig.legalName}`
     },
     description: t('description'),
-    applicationName: siteConfig.tradingName
+    applicationName: siteConfig.tradingName,
+    openGraph: {
+      type: 'website',
+      siteName: siteConfig.tradingName,
+      locale: localeTags[locale as keyof typeof localeTags]
+    }
   };
 }
 
@@ -57,10 +68,16 @@ export default async function LocaleLayout({ children, params }: LayoutProps<'/[
       <head>
         {/* Marks script support before first paint so the gate intro can hide the rail without a flash. */}
         <script dangerouslySetInnerHTML={{ __html: "document.documentElement.classList.add('js')" }} />
+        {trackingEnabled && <GoogleTag debug={trackingDebug} />}
       </head>
       <body>
-        <NextIntlClientProvider>{children}</NextIntlClientProvider>
+        <JsonLd data={businessSchema(locale)} />
+        <NextIntlClientProvider>
+          {children}
+          {trackingEnabled && <ConsentBanner />}
+        </NextIntlClientProvider>
         <ClickIdCapture />
+        {trackingEnabled && <LinkTracker />}
         <Analytics />
         <SpeedInsights />
       </body>

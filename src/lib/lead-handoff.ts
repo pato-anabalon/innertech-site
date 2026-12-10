@@ -2,7 +2,7 @@
 // the proof that someone really sent a form, and the email and phone the Google tag needs for
 // enhanced conversions. It lapses after half an hour.
 
-export type LeadHandoff = { formName: string; email: string; phone: string; at: number };
+export type LeadHandoff = { formName: string; email: string; phone: string; at: number; reported?: boolean };
 
 const KEY = 'innertech:lead';
 const LIFETIME_MS = 30 * 60 * 1000;
@@ -12,6 +12,15 @@ export const saveLead = (lead: Omit<LeadHandoff, 'at'>) => {
     sessionStorage.setItem(KEY, JSON.stringify({ ...lead, at: Date.now() }));
   } catch {
     // Blocked storage: the thank-you page will send the visitor back to the form's page instead.
+  }
+};
+
+// After /thank-you has reported the lead, so reloading the page does not count it twice.
+export const markLeadReported = (lead: LeadHandoff) => {
+  try {
+    sessionStorage.setItem(KEY, JSON.stringify({ ...lead, reported: true }));
+  } catch {
+    // Blocked storage: nothing to mark.
   }
 };
 

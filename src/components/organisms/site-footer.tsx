@@ -2,9 +2,11 @@ import { ArrowUp, Mail, Phone } from 'lucide-react';
 import Image from 'next/image';
 import { useTranslations } from 'next-intl';
 
+import { CookieSettingsButton } from '@/components/molecules/cookie-settings-button';
 import { LightField } from '@/components/organisms/light-field';
 import { siteConfig } from '@/data/site';
 import { Link } from '@/i18n/navigation';
+import { trackingEnabled } from '@/lib/tracking-config';
 
 const menu = [
   { key: 'services', href: '/services' },
@@ -201,6 +203,12 @@ export function SiteFooter() {
               </Link>
             </li>
           ))}
+          {trackingEnabled && (
+            <li className="flex items-center gap-3">
+              <span aria-hidden="true" className="size-1 rounded-full bg-orange" />
+              <CookieSettingsButton className="cursor-pointer underline underline-offset-4 hover:text-paper" />
+            </li>
+          )}
         </ul>
       </div>
 

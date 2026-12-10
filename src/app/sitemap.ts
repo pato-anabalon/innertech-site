@@ -1,10 +1,21 @@
 import type { MetadataRoute } from 'next';
 
+import { areas } from '@/data/areas';
+import { services } from '@/data/services';
 import { locales } from '@/i18n/locales';
 import { languageAlternates, localizedUrl } from '@/lib/localized-url';
 
 // Extended as each page ships (services, areas, projects, legal…).
-const publicPaths = ['/', '/contact-us'];
+const publicPaths = [
+  '/',
+  ...services.map((service) => `/services/${service.slug}`),
+  '/areas',
+  ...areas.map((area) => `/areas/${area.slug}`),
+  '/contact-us',
+  '/privacy-policy',
+  '/terms-and-conditions',
+  '/terms-of-trade'
+];
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return publicPaths.flatMap((path) =>

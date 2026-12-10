@@ -124,6 +124,7 @@
     "faqAsk": "Ask a question",
     "faqDone": "That covers the common ones. Anything else, give us a call and talk to the team.",
     "facts": {
+      "owned": "New Zealand owned and operated",
       "hours": "Monday to Friday, 8:00am to 4:30pm",
       "area": "All of Auckland, Orewa to Pukekohe",
       "afterHours": "After hours and emergencies: {phone}"
@@ -236,5 +237,46 @@
     "title": "Thanks, we've received your request.",
     "sentence": "We'll contact you within 1 business day. Need us sooner? Call {phone}.",
     "action": "Back to the home page"
+  },
+  "consent": {
+    "label": "Cookie choice",
+    "text": "We use cookies to measure visits and how our Google ads perform. You can accept or reject them.",
+    "more": "Privacy policy",
+    "accept": "Accept",
+    "reject": "Reject",
+    "settings": "Cookie settings"
+  },
+  "legal": {
+    "index": "On this page",
+    "englishOnly": "This document is available in English only. The English version is the one that applies.",
+    "privacy": {
+      "title": "Privacy and cookies policy",
+      "description": "How Innertech Ltd, trading as Innertech Gates, collects, uses and protects personal information, and how this website uses cookies."
+    },
+    "websiteTerms": {
+      "title": "Website terms of use",
+      "description": "The terms for using the Innertech Gates website, operated by Innertech Ltd, trading as Innertech Gates."
+    },
+    "termsOfTrade": {
+      "title": "Terms and conditions of trade",
+      "description": "The terms on which Innertech Ltd, trading as Innertech Gates, supplies gate automation, repairs, servicing and related goods and services."
+    }
+  },
+  "areas": {
+    "metaTitle": "Gate Automation & Repairs Across Auckland",
+    "metaDescription": "Gate automation, repairs and servicing in every part of Auckland, from Orewa and Silverdale to Drury and Pukekohe. Find your area and get a free quote.",
+    "heroTitle": "Gates across Auckland",
+    "heroSentence": "From Orewa and Silverdale to Drury and Pukekohe, we automate, repair and service gates in every part of Auckland.",
+    "listHeading": "Find your area",
+    "listIntro": "Eight zones, one team. Pick yours to see the suburbs we cover and the work we've done nearby."
+  },
+  "area": {
+    "focusHeading": "Gates in {area}",
+    "suburbs": "Suburbs we cover",
+    "notListed": "Not on the list? We cover the rest of Auckland too.",
+    "servicesHeading": "What we do in {area}",
+    "workHeading": "Recent work in {area}",
+    "coverQuestion": "Do you work in {area}?",
+    "coverAnswer": "Yes. We cover all of {area}, including {suburbs}, and the rest of Auckland."
   }
 }

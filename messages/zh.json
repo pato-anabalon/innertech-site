@@ -16,5 +16,9 @@
     "signLine": "如果您的大门关得不如这扇顺畅，",
     "signAction": "联系我们",
     "signSmall": "Innertech Gates · 免费电话"
+  },
+  "legal": {
+    "index": "本页内容",
+    "englishOnly": "本文件仅提供英文版本，以英文版本为准。"
   }
 }

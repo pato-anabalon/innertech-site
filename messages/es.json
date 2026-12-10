@@ -16,5 +16,9 @@
     "signLine": "Si tu portón no cierra como éste,",
     "signAction": "hablemos",
     "signSmall": "Innertech Gates · Línea gratuita"
+  },
+  "legal": {
+    "index": "En esta página",
+    "englishOnly": "Este documento solo está disponible en inglés. La versión en inglés es la que aplica."
   }
 }

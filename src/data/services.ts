@@ -13,6 +13,8 @@ export type Service = {
   // Page title / H1 pattern requested by the Google Ads review: "<Service> Auckland".
   seoTitle: Localized;
   summary: Localized;
+  // The search result snippet: the service and "Auckland", under about 155 characters.
+  metaDescription: Localized;
   body: Localized<string[]>;
   includes: Localized<string[]>;
   keywords: string[];
@@ -29,6 +31,9 @@ export const services: Service[] = [
     seoTitle: { en: 'Gate Automation Auckland' },
     summary: {
       en: 'New automation for swing and sliding gates and barrier arms, for homes, businesses and industrial sites. Free quotes on new automation.'
+    },
+    metaDescription: {
+      en: 'Gate automation in Auckland: swing and sliding gate motors and barrier arms installed and commissioned for homes and businesses. Free quotes.'
     },
     body: {
       en: [
@@ -74,6 +79,9 @@ export const services: Service[] = [
     summary: {
       en: 'Gate not opening, stopping halfway or making noise? We diagnose and repair motors, control boards, remotes, safety beams and gate hardware for all major brands across Auckland.'
     },
+    metaDescription: {
+      en: 'Gate repairs across Auckland: motors, control boards, remotes, safety beams and hardware, for all major brands. Call 0800 860 501.'
+    },
     body: {
       en: [
         'Our technicians repair what is already on your gate: Centurion, FAAC, CAME, BFT, Nice, Roger and every other major brand.',
@@ -115,6 +123,9 @@ export const services: Service[] = [
     summary: {
       en: 'Old or failed motor? We supply and install quality gate motors, batteries and spare parts, and upgrade older systems to modern, reliable automation.'
     },
+    metaDescription: {
+      en: 'Gate motor replacement in Auckland: quality motors, batteries and spare parts supplied and installed, and older systems upgraded.'
+    },
     body: {
       en: [
         'When a motor is beyond repair, or parts are no longer made, we replace it with one sized to your gate and wire it to the safety devices you already have where they are sound.',
@@ -141,6 +152,9 @@ export const services: Service[] = [
     seoTitle: { en: 'Gate Servicing & Maintenance Auckland' },
     summary: {
       en: 'Regular servicing keeps your gate safe and extends its life. Scheduled inspection, maintenance and report (IMR) for homes, commercial and industrial sites.'
+    },
+    metaDescription: {
+      en: 'Gate servicing and maintenance in Auckland: scheduled inspection, maintenance and report (IMR) for homes, commercial and industrial sites.'
     },
     body: {
       en: [
@@ -169,6 +183,9 @@ export const services: Service[] = [
     summary: {
       en: 'Video intercoms, keypads, GSM and phone or app control, and smart-home integration, so you can open your gate from anywhere.'
     },
+    metaDescription: {
+      en: 'Gate intercoms and access control in Auckland: video intercoms, keypads, GSM and app control, installed and connected to your gate.'
+    },
     body: {
       en: [
         'See who is at the gate and let them in from your phone. We install video intercoms, keypads, card and fob readers, and GSM or app controllers.',
@@ -194,6 +211,9 @@ export const services: Service[] = [
     summary: {
       en: 'Aluminium and steel gates designed to suit your property, built by our trusted fabrication partner and installed and automated by Innertech.'
     },
+    metaDescription: {
+      en: 'Custom aluminium and steel gates in Auckland, designed to suit your property, built by our fabrication partner, installed and automated by us.'
+    },
     body: {
       en: [
         'We design the gate with you, measure the site, and have it built by our trusted fabrication partner in aluminium or steel.',
@@ -218,6 +238,9 @@ export const services: Service[] = [
     seoTitle: { en: 'Commercial Gates Auckland' },
     summary: {
       en: 'Sliding gates, barrier arms, turnstiles, access control and maintenance agreements for businesses, body corporates and property managers, with priority response for service-agreement clients.'
+    },
+    metaDescription: {
+      en: 'Commercial and industrial gates in Auckland: sliding gates, barrier arms, turnstiles, access control and maintenance agreements.'
     },
     body: {
       en: [
