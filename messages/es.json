@@ -20,5 +20,22 @@
   "legal": {
     "index": "En esta página",
     "englishOnly": "Este documento solo está disponible en inglés. La versión en inglés es la que aplica."
+  },
+  "actionBar": {
+    "label": "Contacto rápido",
+    "call": "Llamar",
+    "whatsapp": "WhatsApp"
+  },
+  "servicesIndex": {
+    "metaTitle": "Servicios de portones en Auckland",
+    "metaDescription": "Automatización, reparación, motores, mantención, intercomunicadores, portones a medida y portones comerciales en todo Auckland. Cotización gratis.",
+    "heroTitle": "Todo para tu portón, un solo equipo",
+    "heroSentence": "Automatización, reparaciones, motores, mantención y control de acceso para casas y empresas en todo Auckland.",
+    "listHeading": "Lo que hacemos",
+    "listIntro": "Siete servicios, desde un portón de entrada hasta el acceso de un sitio industrial. Elige uno para ver qué incluye.",
+    "link": "Ver el servicio"
+  },
+  "home": {
+    "faqMore": "Ver más preguntas (quedan {count})"
   }
 }

@@ -92,6 +92,7 @@ Patrón: `componente-parte`. Los ids con `<...>` se completan con el slug, id o 
 - `faq-chat-question-<index>` (a question asked; all of them before the page is live)
 - `faq-chat-suggestions`
 - `faq-chat-suggestion-<index>`
+- `faq-chat-more` (phone only, while more suggestions are out of view)
 
 ## faq-split
 
@@ -289,6 +290,18 @@ Patrón: `componente-parte`. Los ids con `<...>` se completan con el slug, id o 
 
 - `quote-form`
 - `quote-form-submit`
+
+## service-index
+
+- `service-index`
+- `service-index-heading`
+- `service-index-link-*`
+
+## mobile-action-bar
+
+- `mobile-action-bar`
+- `mobile-action-bar-call`
+- `mobile-action-bar-whatsapp`
 
 ## consent-banner
 

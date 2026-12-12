@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { useTranslations } from 'next-intl';
 import { setRequestLocale } from 'next-intl/server';
-import { use } from 'react';
+import { Fragment, use } from 'react';
 
 import { buttonClassName } from '@/components/atoms/button-link';
 import { JsonLd } from '@/components/atoms/json-ld';
@@ -16,8 +16,8 @@ import { RailPage } from '@/components/templates/rail-page';
 import { intercomBrands, motorBrands } from '@/data/brands';
 import { faqs } from '@/data/faq';
 import { featuredProjects } from '@/data/projects';
-import { getService, services } from '@/data/services';
-import { siteConfig } from '@/data/site';
+import { getService, servicePath, services } from '@/data/services';
+import { mainPhone, siteConfig } from '@/data/site';
 import { symptoms } from '@/data/symptoms';
 import type { Locale } from '@/i18n/locales';
 import { Link } from '@/i18n/navigation';
@@ -29,7 +29,7 @@ export function generateStaticParams() {
   return services.map((service) => ({ slug: service.slug }));
 }
 
-export async function generateMetadata({ params }: PageProps<'/[locale]/services/[slug]'>): Promise<Metadata> {
+export async function generateMetadata({ params }: PageProps<'/[locale]/[slug]'>): Promise<Metadata> {
   const { locale, slug } = await params;
   const service = getService(slug);
 
@@ -37,7 +37,7 @@ export async function generateMetadata({ params }: PageProps<'/[locale]/services
     return {};
   }
 
-  const path = `/services/${slug}`;
+  const path = servicePath(slug);
 
   return {
     title: pick(service.seoTitle, locale as Locale),
@@ -46,7 +46,7 @@ export async function generateMetadata({ params }: PageProps<'/[locale]/services
   };
 }
 
-export default function ServicePage({ params }: PageProps<'/[locale]/services/[slug]'>) {
+export default function ServicePage({ params }: PageProps<'/[locale]/[slug]'>) {
   const { locale: requestedLocale, slug } = use(params);
   setRequestLocale(requestedLocale);
 
@@ -109,12 +109,12 @@ export default function ServicePage({ params }: PageProps<'/[locale]/services/[s
           t('home.facts.owned'),
           t('home.facts.hours'),
           t('home.facts.area'),
-          <>
+          <Fragment key="afterHours">
             {t('home.facts.afterHours', { phone: '' })}
             <a href={phones.afterHours.href} className="tabular font-semibold underline underline-offset-4">
               {phones.afterHours.display}
             </a>
-          </>
+          </Fragment>
         ]}
         items={faqItems}
         actions={
@@ -122,8 +122,8 @@ export default function ServicePage({ params }: PageProps<'/[locale]/services/[s
             <Link href={action.href} className={buttonClassName('accent')}>
               {action.label}
             </Link>
-            <a href={phones.freephone.href} className="tabular font-semibold underline underline-offset-4">
-              {t('common.callUs')} {phones.freephone.display}
+            <a href={mainPhone.href} className="tabular font-semibold underline underline-offset-4">
+              {t('common.callUs')} {mainPhone.display}
             </a>
           </>
         }

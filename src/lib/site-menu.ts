@@ -1,7 +1,7 @@
 import { areas } from '@/data/areas';
 import type { PhotoId } from '@/data/media';
 import { featuredProjects } from '@/data/projects';
-import { services } from '@/data/services';
+import { servicePath, services } from '@/data/services';
 import type { Locale } from '@/i18n/locales';
 import { pick } from '@/lib/localized';
 
@@ -28,7 +28,7 @@ export const aboutLinks = [
   { id: 'vision', href: '/about#vision' },
   { id: 'team', href: '/about#team' },
   { id: 'reviews', href: '/reviews' },
-  { id: 'faq', href: '/faq' }
+  { id: 'faq', href: '/#faq' }
 ] as const;
 
 export type AboutLinkId = (typeof aboutLinks)[number]['id'];
@@ -53,7 +53,7 @@ export const buildMenuPanels = (locale: Locale, aboutLabels: Record<AboutLinkId,
     columns: 1,
     links: services.map((service) => ({
       id: service.slug,
-      href: `/services/${service.slug}`,
+      href: servicePath(service.slug),
       label: pick(service.name, locale)
     })),
     cards: [0, 1, 2].map(caseStudy)

@@ -9,6 +9,7 @@ import { useRef } from 'react';
 import { Photo } from '@/components/atoms/photo';
 import { FolderCard } from '@/components/molecules/folder-card';
 import type { PhotoId } from '@/data/media';
+import { servicePath } from '@/data/services';
 import { Link } from '@/i18n/navigation';
 
 gsap.registerPlugin(ScrollTrigger, useGSAP);
@@ -138,7 +139,7 @@ export function ServiceScene({ heading, allLabel, items, backdrop }: ServiceScen
               <li key={item.slug} className="shrink-0 snap-start last:pr-[var(--gutter)] lg:last:pr-0">
                 <FolderCard
                   size="feature"
-                  href={`/services/${item.slug}`}
+                  href={servicePath(item.slug)}
                   number={index + 1}
                   title={item.name}
                   detail={item.detail}

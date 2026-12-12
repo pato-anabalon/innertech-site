@@ -63,7 +63,7 @@ export const symptoms: Symptom[] = [
     remedy: {
       en: 'We reprogram or replace remotes and receivers, and can add phone or keypad access while we are there.'
     },
-    service: 'intercoms-access-control',
+    service: 'intercom-access-control',
     photo: 'keypad-remotes'
   },
   {
@@ -71,7 +71,7 @@ export const symptoms: Symptom[] = [
     label: { en: 'It’s noisy or slow' },
     causes: { en: ['Worn wheels, rollers or hinges', 'Gear rack out of mesh', 'Motor gearbox wearing out'] },
     remedy: { en: 'A service usually sorts it: we adjust, lubricate and replace worn parts before they fail.' },
-    service: 'servicing-maintenance',
+    service: 'gate-maintenance',
     photo: 'freemans-bay-gate-wheel'
   },
   {

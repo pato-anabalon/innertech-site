@@ -30,7 +30,7 @@ describe('serviceSchema', () => {
     expect(schema).toMatchObject({
       '@type': 'Service',
       provider: { '@id': 'https://www.innertech.co.nz/#business' },
-      url: `https://www.innertech.co.nz/es/services/${services[0].slug}`
+      url: `https://www.innertech.co.nz/es/${services[0].slug}`
     });
   });
 });

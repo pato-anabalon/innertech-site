@@ -6,8 +6,8 @@ import { useEffect, useRef, useState, type CSSProperties } from 'react';
 
 import { buttonClassName } from '@/components/atoms/button-link';
 import { Photo } from '@/components/atoms/photo';
-import { getService } from '@/data/services';
-import { siteConfig } from '@/data/site';
+import { getService, servicePath } from '@/data/services';
+import { mainPhone } from '@/data/site';
 import { symptoms } from '@/data/symptoms';
 import type { Locale } from '@/i18n/locales';
 import { Link } from '@/i18n/navigation';
@@ -30,7 +30,7 @@ export function SymptomChecker({ initialSymptom }: SymptomCheckerProps) {
   const locale = useLocale() as Locale;
   const [selected, setSelected] = useState(initialSymptom ?? symptoms[0].id);
   const hoverTimer = useRef<number | undefined>(undefined);
-  const phone = siteConfig.phones.freephone;
+  const phone = mainPhone;
 
   useEffect(() => () => window.clearTimeout(hoverTimer.current), []);
 
@@ -126,7 +126,7 @@ export function SymptomChecker({ initialSymptom }: SymptomCheckerProps) {
                   {service && (
                     <Link
                       data-testid={open ? 'symptom-checker-service-link' : undefined}
-                      href={`/services/${service.slug}`}
+                      href={servicePath(service.slug)}
                       tabIndex={open ? undefined : -1}
                       aria-hidden={open ? undefined : true}
                       aria-label={t('checkerService', { service: pick(service.name, locale).toLowerCase() })}

@@ -46,6 +46,8 @@
   --gutter: clamp(16px, 2.2vw, 32px);
   --section-gap: clamp(96px, 13vw, 200px);
   --rail-height: 76px;
+  /* The Call / WhatsApp bar at the foot of a phone screen (hidden from lg up). */
+  --action-bar-height: calc(64px + env(safe-area-inset-bottom));
   --w-heading: 600;
   --w-body: 400;
   --ls-heading: -0.02em;
@@ -61,9 +63,13 @@
 
 html {
   scroll-padding-top: calc(var(--rail-height) + 16px);
+  /* Nothing may widen the page sideways on a phone (mobile browsers need it on body too). clip,
+     unlike hidden, keeps sticky and pinned sections working. */
+  overflow-x: clip;
 }
 
 body {
+  overflow-x: clip;
   background: var(--bg);
   color: var(--ink);
   font-family: var(--font-sans);

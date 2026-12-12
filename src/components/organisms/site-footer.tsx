@@ -12,7 +12,7 @@ const menu = [
   { key: 'services', href: '/services' },
   { key: 'projects', href: '/projects' },
   { key: 'about', href: '/about' },
-  { key: 'faq', href: '/faq' },
+  { key: 'faq', href: '/#faq' },
   { key: 'contact', href: '/contact-us' }
 ] as const;
 
@@ -151,7 +151,7 @@ export function SiteFooter() {
             {t('footer.contact')}
           </h2>
           <ul className="tabular mt-4 grid gap-2 text-[length:var(--text-small)] sm:grid-cols-[repeat(2,max-content)] lg:self-end">
-            {(['freephone', 'office', 'mobile', 'afterHours'] as const).map((id) => (
+            {(['mobile', 'freephone', 'office', 'afterHours'] as const).map((id) => (
               <li key={id}>
                 <a href={phones[id].href} className={`${chip} w-full justify-between gap-5`}>
                   <span className="text-paper/70">{t(`phones.${id}`)}</span>

@@ -11,6 +11,7 @@ import { ClickIdCapture } from '@/components/organisms/click-id-capture';
 import { ConsentBanner } from '@/components/organisms/consent-banner';
 import { GoogleTag } from '@/components/organisms/google-tag';
 import { LinkTracker } from '@/components/organisms/link-tracker';
+import { MobileActionBar } from '@/components/organisms/mobile-action-bar';
 import { siteConfig } from '@/data/site';
 import { localeDirection, localeTags, routing } from '@/i18n/routing';
 import { businessSchema } from '@/lib/structured-data';
@@ -74,6 +75,7 @@ export default async function LocaleLayout({ children, params }: LayoutProps<'/[
         <JsonLd data={businessSchema(locale)} />
         <NextIntlClientProvider>
           {children}
+          <MobileActionBar />
           {trackingEnabled && <ConsentBanner />}
         </NextIntlClientProvider>
         <ClickIdCapture />

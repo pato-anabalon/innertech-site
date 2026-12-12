@@ -1,4 +1,5 @@
 import { useLocale, useTranslations } from 'next-intl';
+import { Fragment } from 'react';
 
 import { buttonClassName } from '@/components/atoms/button-link';
 import { BrandStream } from '@/components/organisms/brand-stream';
@@ -17,7 +18,7 @@ import { intercomBrands, motorBrands } from '@/data/brands';
 import { faqs } from '@/data/faq';
 import { featuredProjects } from '@/data/projects';
 import { services } from '@/data/services';
-import { siteConfig } from '@/data/site';
+import { mainPhone, siteConfig } from '@/data/site';
 import type { Locale } from '@/i18n/locales';
 import { Link } from '@/i18n/navigation';
 import { pick } from '@/lib/localized';
@@ -45,7 +46,7 @@ export function HomeView() {
     name: 'Burwood Crescent',
     suburb: 'Remuera',
     summary: 'A custom panelled gate, from aluminium stock to automated handover.',
-    services: ['custom-gates-fences', 'gate-automation'],
+    services: ['automatic-gates-fabrication', 'gate-automation'],
     video: 'remuera-aluminium-stock'
   });
 
@@ -98,9 +99,9 @@ export function HomeView() {
         everyLabel={t('home.projectsFilters.all')}
         filters={[
           { id: 'automation', label: t('home.projectsFilters.automation'), services: ['gate-automation'] },
-          { id: 'custom', label: t('home.projectsFilters.custom'), services: ['custom-gates-fences'] },
-          { id: 'commercial', label: t('home.projectsFilters.commercial'), services: ['commercial-industrial'] },
-          { id: 'access', label: t('home.projectsFilters.access'), services: ['intercoms-access-control'] }
+          { id: 'custom', label: t('home.projectsFilters.custom'), services: ['automatic-gates-fabrication'] },
+          { id: 'commercial', label: t('home.projectsFilters.commercial'), services: ['commercial-industrial-gates'] },
+          { id: 'access', label: t('home.projectsFilters.access'), services: ['intercom-access-control'] }
         ]}
         items={projectItems}
       />
@@ -120,7 +121,7 @@ export function HomeView() {
       <QuoteSheet />
 
       <FaqChat
-        id="faq-heading"
+        id="faq"
         heading={t('home.faqHeading')}
         intro={t('home.faqIntro')}
         status={t('home.faqStatus')}
@@ -128,12 +129,12 @@ export function HomeView() {
           t('home.facts.owned'),
           t('home.facts.hours'),
           t('home.facts.area'),
-          <>
+          <Fragment key="afterHours">
             {t('home.facts.afterHours', { phone: '' })}
             <a href={phones.afterHours.href} className="tabular font-semibold underline underline-offset-4">
               {phones.afterHours.display}
             </a>
-          </>
+          </Fragment>
         ]}
         items={faqItems}
         actions={
@@ -141,8 +142,8 @@ export function HomeView() {
             <Link href="/contact-us" className={buttonClassName('accent')}>
               {t('common.getQuote')}
             </Link>
-            <a href={phones.freephone.href} className="tabular font-semibold underline underline-offset-4">
-              {t('common.callUs')} {phones.freephone.display}
+            <a href={mainPhone.href} className="tabular font-semibold underline underline-offset-4">
+              {t('common.callUs')} {mainPhone.display}
             </a>
           </>
         }

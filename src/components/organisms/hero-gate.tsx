@@ -307,14 +307,14 @@ export function HeroGate({ quoteHref }: { quoteHref: string }) {
           <p
             data-testid="hero-gate-loader-counter"
             data-gate-meta
-            className="font-display tabular absolute bottom-[var(--gutter)] left-[var(--gutter)] text-[length:var(--text-title)] leading-none"
+            className="font-display tabular absolute bottom-[calc(var(--gutter)+var(--action-bar-height))] lg:bottom-[var(--gutter)] left-[var(--gutter)] text-[length:var(--text-title)] leading-none"
           >
             <span data-gate-count>000</span>
           </p>
           <p
             data-testid="hero-gate-loader-line"
             data-gate-meta
-            className="absolute right-[var(--gutter)] bottom-[var(--gutter)] max-w-[24ch] text-right text-[length:var(--text-small)]"
+            className="absolute right-[var(--gutter)] bottom-[calc(var(--gutter)+var(--action-bar-height))] lg:bottom-[var(--gutter)] max-w-[24ch] text-right text-[length:var(--text-small)]"
           >
             {t('loaderLine')}
           </p>
@@ -328,7 +328,7 @@ export function HeroGate({ quoteHref }: { quoteHref: string }) {
         onClick={toggle}
         disabled={!ready}
         aria-pressed={!open}
-        className={`group pointer-events-auto absolute right-[var(--gutter)] bottom-[var(--gutter)] z-40 flex items-center gap-4 text-paper`}
+        className={`group pointer-events-auto absolute right-[var(--gutter)] bottom-[calc(var(--gutter)+var(--action-bar-height))] lg:bottom-[var(--gutter)] z-40 flex items-center gap-4 text-paper`}
       >
         <span
           data-testid="hero-gate-remote-label"

@@ -148,13 +148,14 @@
       "custom": "Custom gates",
       "commercial": "Commercial",
       "access": "Access control"
-    }
+    },
+    "faqMore": "Show more questions ({count} left)"
   },
   "phones": {
     "freephone": "Freephone",
-    "office": "Office",
-    "mobile": "Mobile",
-    "afterHours": "After hours"
+    "office": "Technical support",
+    "mobile": "Customer service",
+    "afterHours": "After hours & emergencies"
   },
   "footer": {
     "contact": "Contact",
@@ -185,7 +186,7 @@
   },
   "contact": {
     "metaTitle": "Contact us and get a free quote, Auckland",
-    "metaDescription": "Ask for a free gate quote or book a repair anywhere in Auckland. Call 0800 860 501, message us on WhatsApp or send the form; we reply within 1 business day.",
+    "metaDescription": "Ask for a free gate quote or book a repair anywhere in Auckland. Call 021 860 547, message us on WhatsApp or send the form; we reply within 1 business day.",
     "heroTitle": "Get a free quote",
     "heroSentence": "Tell us about your gate. The visit and the quote are free, anywhere in Auckland.",
     "heroAction": "Send your enquiry",
@@ -278,5 +279,19 @@
     "workHeading": "Recent work in {area}",
     "coverQuestion": "Do you work in {area}?",
     "coverAnswer": "Yes. We cover all of {area}, including {suburbs}, and the rest of Auckland."
+  },
+  "actionBar": {
+    "label": "Quick contact",
+    "call": "Call",
+    "whatsapp": "WhatsApp"
+  },
+  "servicesIndex": {
+    "metaTitle": "Gate Services Auckland",
+    "metaDescription": "Gate automation, repairs, motors, servicing, intercoms, custom gates and commercial gates across Auckland. One local team since 2005. Free quotes.",
+    "heroTitle": "Every gate job, one team",
+    "heroSentence": "Automation, repairs, motors, servicing and access control for homes and businesses across Auckland.",
+    "listHeading": "What we do",
+    "listIntro": "Seven services, from a single driveway gate to a site entrance that opens all day. Pick one to see what's included.",
+    "link": "See the service"
   }
 }

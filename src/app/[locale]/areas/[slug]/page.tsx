@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { useTranslations } from 'next-intl';
 import { setRequestLocale } from 'next-intl/server';
-import { use } from 'react';
+import { Fragment, use } from 'react';
 
 import { buttonClassName } from '@/components/atoms/button-link';
 import { JsonLd } from '@/components/atoms/json-ld';
@@ -16,7 +16,7 @@ import { areas, getArea } from '@/data/areas';
 import { faqs } from '@/data/faq';
 import { featuredProjects } from '@/data/projects';
 import { services } from '@/data/services';
-import { siteConfig } from '@/data/site';
+import { mainPhone, siteConfig } from '@/data/site';
 import type { Locale } from '@/i18n/locales';
 import { Link } from '@/i18n/navigation';
 import { pick } from '@/lib/localized';
@@ -106,12 +106,12 @@ export default function AreaPage({ params }: PageProps<'/[locale]/areas/[slug]'>
         facts={[
           t('home.facts.owned'),
           t('home.facts.hours'),
-          <>
+          <Fragment key="afterHours">
             {t('home.facts.afterHours', { phone: '' })}
             <a href={phones.afterHours.href} className="tabular font-semibold underline underline-offset-4">
               {phones.afterHours.display}
             </a>
-          </>
+          </Fragment>
         ]}
         items={faqItems}
         actions={
@@ -119,8 +119,8 @@ export default function AreaPage({ params }: PageProps<'/[locale]/areas/[slug]'>
             <Link href="/contact-us" className={buttonClassName('accent')}>
               {t('common.getQuote')}
             </Link>
-            <a href={phones.freephone.href} className="tabular font-semibold underline underline-offset-4">
-              {t('common.callUs')} {phones.freephone.display}
+            <a href={mainPhone.href} className="tabular font-semibold underline underline-offset-4">
+              {t('common.callUs')} {mainPhone.display}
             </a>
           </>
         }

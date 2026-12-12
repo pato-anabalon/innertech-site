@@ -1,6 +1,6 @@
 import { useTranslations } from 'next-intl';
 
-import { siteConfig } from '@/data/site';
+import { mainPhone } from '@/data/site';
 import { Link } from '@/i18n/navigation';
 
 // A kiwi in profile: round body, small head, the long curved beak and two legs.
@@ -25,7 +25,6 @@ function Kiwi({ className = '' }: { className?: string }) {
 // It scales with its own width (container units), so it reads the same on a phone and on a desktop.
 export function GateSign({ quoteHref }: { quoteHref: string }) {
   const t = useTranslations('hero');
-  const freephone = siteConfig.phones.freephone;
 
   return (
     <div
@@ -63,8 +62,8 @@ export function GateSign({ quoteHref }: { quoteHref: string }) {
         </div>
         <p className="mt-[1.6cqw] text-[2.9cqw] font-bold tracking-[0.04em] uppercase">
           {t('signSmall')}{' '}
-          <a data-testid="gate-sign-phone" href={freephone.href} className="tabular underline underline-offset-2">
-            {freephone.display}
+          <a data-testid="gate-sign-phone" href={mainPhone.href} className="tabular underline underline-offset-2">
+            {mainPhone.display}
           </a>
         </p>
       </div>

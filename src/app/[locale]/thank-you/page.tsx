@@ -5,7 +5,7 @@ import { use } from 'react';
 
 import { LeadGuard } from '@/components/organisms/lead-guard';
 import { RailPage } from '@/components/templates/rail-page';
-import { siteConfig } from '@/data/site';
+import { mainPhone } from '@/data/site';
 
 // Where every form lands after a successful submission. Not in the menu or the sitemap, kept out of
 // search results, and only shown to someone who has just sent a form.
@@ -24,7 +24,7 @@ export default function ThankYouPage({ params }: PageProps<'/[locale]/thank-you'
   setRequestLocale(locale);
 
   const t = useTranslations('thankYou');
-  const phone = siteConfig.phones.freephone.display;
+  const phone = mainPhone.display;
 
   return (
     <LeadGuard>

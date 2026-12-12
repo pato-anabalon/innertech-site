@@ -1,6 +1,6 @@
 import { areas } from '@/data/areas';
-import type { Service } from '@/data/services';
-import { siteConfig } from '@/data/site';
+import { type Service, servicePath } from '@/data/services';
+import { mainPhone, siteConfig } from '@/data/site';
 import type { Locale } from '@/i18n/locales';
 import { pick } from '@/lib/localized';
 import { localizedUrl } from '@/lib/localized-url';
@@ -25,8 +25,9 @@ export const businessSchema = (locale: Locale): Thing => {
     logo: `${siteConfig.url}/assets/brand/innertech-gate-automation-logo.png`,
     image: `${siteConfig.url}/assets/brand/innertech-gate-automation-logo.png`,
     email: siteConfig.email,
-    telephone: phones.freephone.href.replace('tel:', ''),
+    telephone: mainPhone.href.replace('tel:', ''),
     identifier: { '@type': 'PropertyValue', propertyID: 'NZBN', value: siteConfig.nzbn },
+    foundingDate: siteConfig.foundingDate,
     founder: { '@type': 'Person', name: siteConfig.founder },
     address: { '@type': 'PostalAddress', addressLocality: 'Auckland', addressRegion: 'Auckland', addressCountry: 'NZ' },
     areaServed: [
@@ -39,10 +40,15 @@ export const businessSchema = (locale: Locale): Thing => {
       opens: hours.opens,
       closes: hours.closes
     },
-    contactPoint: (['freephone', 'office', 'mobile', 'afterHours'] as const).map((id) => ({
+    contactPoint: (['mobile', 'freephone', 'office', 'afterHours'] as const).map((id) => ({
       '@type': 'ContactPoint',
       telephone: phones[id].href.replace('tel:', ''),
-      contactType: id === 'afterHours' ? 'emergency' : 'customer service',
+      contactType: {
+        mobile: 'customer service',
+        freephone: 'customer service',
+        office: 'technical support',
+        afterHours: 'emergency'
+      }[id],
       areaServed: 'NZ',
       availableLanguage: 'en'
     })),
@@ -57,7 +63,7 @@ export const serviceSchema = (service: Service, locale: Locale): Thing => ({
   name: pick(service.seoTitle, locale),
   serviceType: pick(service.name, locale),
   description: pick(service.summary, locale),
-  url: localizedUrl(`/services/${service.slug}`, locale),
+  url: localizedUrl(servicePath(service.slug), locale),
   provider: { '@id': BUSINESS_ID },
   areaServed: { '@type': 'City', name: 'Auckland' }
 });

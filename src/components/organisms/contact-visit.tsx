@@ -74,7 +74,7 @@ export function ContactVisit({ photo, photoPosition }: ContactVisitProps) {
             </dl>
 
             <ul data-testid="contact-visit-phones" className="tabular mt-6 flex flex-col gap-1 font-semibold">
-              {(['freephone', 'office', 'mobile'] as const).map((id) => (
+              {(['mobile', 'freephone', 'office'] as const).map((id) => (
                 <li key={id} className="flex justify-between gap-4">
                   <span className="font-normal">{t(`phones.${id}`)}</span>
                   <a href={phones[id].href} className="underline-offset-4 hover:underline">

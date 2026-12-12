@@ -20,5 +20,22 @@
   "legal": {
     "index": "本页内容",
     "englishOnly": "本文件仅提供英文版本，以英文版本为准。"
+  },
+  "actionBar": {
+    "label": "快速联系",
+    "call": "致电",
+    "whatsapp": "WhatsApp"
+  },
+  "servicesIndex": {
+    "metaTitle": "奥克兰大门服务",
+    "metaDescription": "奥克兰全区大门自动化、维修、电机、保养、对讲门禁、定制大门及商业大门服务。免费报价。",
+    "heroTitle": "大门的一切，一个团队搞定",
+    "heroSentence": "为奥克兰各地的住宅和企业提供大门自动化、维修、电机、保养和门禁服务。",
+    "listHeading": "我们的服务",
+    "listIntro": "七项服务，从住宅车道大门到全天开合的工地入口。选择一项查看服务内容。",
+    "link": "查看服务"
+  },
+  "home": {
+    "faqMore": "查看更多问题（还有 {count} 个）"
   }
 }

@@ -5,7 +5,7 @@ import { type ChangeEvent, type FocusEvent, type FormEvent, useState } from 'rea
 
 import { buttonClassName } from '@/components/atoms/button-link';
 import { services } from '@/data/services';
-import { siteConfig } from '@/data/site';
+import { mainPhone } from '@/data/site';
 import type { Locale } from '@/i18n/locales';
 import { useRouter } from '@/i18n/navigation';
 import { setLeadUserData, track } from '@/lib/analytics';
@@ -234,8 +234,8 @@ export function QuoteForm({ formName = 'quote_request', defaultService = '' }: Q
           {status === 'rateLimited' || status === 'failed' ? (
             <span className="font-semibold text-[#c4320a]">
               {t(status === 'rateLimited' ? 'rateLimited' : 'failed')}{' '}
-              <a href={siteConfig.phones.freephone.href} className="tabular underline underline-offset-4">
-                {siteConfig.phones.freephone.display}
+              <a href={mainPhone.href} className="tabular underline underline-offset-4">
+                {mainPhone.display}
               </a>
             </span>
           ) : (

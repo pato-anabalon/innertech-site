@@ -10,7 +10,7 @@ import { LightField } from '@/components/organisms/light-field';
 import { MotionLayer } from '@/components/organisms/motion-layer';
 import { SiteFooter } from '@/components/organisms/site-footer';
 import { SiteRail, type RailAction } from '@/components/organisms/site-rail';
-import { siteConfig } from '@/data/site';
+import { mainPhone } from '@/data/site';
 import { Link } from '@/i18n/navigation';
 
 type RailPageProps = {
@@ -25,7 +25,7 @@ type RailPageProps = {
 // the gate standing over the whole of it, then the page.
 export function RailPage({ title, sentence, action, children }: RailPageProps) {
   const t = useTranslations('common');
-  const phone = siteConfig.phones.freephone;
+  const phone = mainPhone;
 
   return (
     <div data-testid="rail-page" className="relative">

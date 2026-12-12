@@ -1,14 +1,15 @@
 import type { MetadataRoute } from 'next';
 
 import { areas } from '@/data/areas';
-import { services } from '@/data/services';
+import { servicePath, services } from '@/data/services';
 import { locales } from '@/i18n/locales';
 import { languageAlternates, localizedUrl } from '@/lib/localized-url';
 
 // Extended as each page ships (services, areas, projects, legal…).
 const publicPaths = [
   '/',
-  ...services.map((service) => `/services/${service.slug}`),
+  '/services',
+  ...services.map((service) => servicePath(service.slug)),
   '/areas',
   ...areas.map((area) => `/areas/${area.slug}`),
   '/contact-us',

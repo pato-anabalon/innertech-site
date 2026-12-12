@@ -9,7 +9,7 @@ import { buttonClassName } from '@/components/atoms/button-link';
 import { LocaleSwitcher } from '@/components/molecules/locale-switcher';
 import { MegaMenu } from '@/components/organisms/mega-menu';
 import { MobileMenu } from '@/components/organisms/mobile-menu';
-import { siteConfig } from '@/data/site';
+import { mainPhone } from '@/data/site';
 import { Link } from '@/i18n/navigation';
 import type { Locale } from '@/i18n/locales';
 import { aboutLinks, buildMenuPanels, menuKeys, type AboutLinkId, type MenuKey } from '@/lib/site-menu';
@@ -120,7 +120,7 @@ export function SiteRail({ action }: SiteRailProps) {
     }
   };
 
-  const phone = siteConfig.phones.freephone;
+  const phone = mainPhone;
 
   return (
     <header

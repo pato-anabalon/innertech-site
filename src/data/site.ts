@@ -11,9 +11,13 @@ export const siteConfig = {
   // Shown as text on every page: Google Ads requires the business to be identified in plain text.
   businessIdentity: 'Innertech Ltd, trading as Innertech Gates',
   nzbn: '9429034413647',
+  // Founded in November 2005 (confirmed by Innertech).
   foundedYear: 2005,
+  foundingDate: '2005-11',
   founder: 'Juan Dadah',
   email: 'service@innertech.co.nz',
+  // Customer service: the mobile (the main number) and the freephone. Technical support: the office line
+  // and the after-hours mobile, which also takes emergencies.
   phones: {
     freephone: { id: 'freephone', display: '0800 860 501', href: 'tel:+64800860501' },
     office: { id: 'office', display: '09 218 7975', href: 'tel:+6492187975' },
@@ -50,3 +54,6 @@ export const siteConfig = {
     }
   }
 } as const;
+
+// The "Call now" number across the site: the customer service mobile.
+export const mainPhone = siteConfig.phones.mobile;

@@ -209,7 +209,7 @@ export function ContactMap() {
           )}
 
           <ul data-testid="contact-map-phones" className="mt-8 flex flex-col gap-2">
-            {(['freephone', 'office', 'mobile'] as const).map((id) => (
+            {(['mobile', 'freephone', 'office'] as const).map((id) => (
               <li key={id}>
                 <a
                   data-testid={`contact-map-phone-${id}`}

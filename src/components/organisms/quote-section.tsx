@@ -44,7 +44,7 @@ export function QuoteSection() {
           <div className="mt-12">
             <p className="text-[0.75rem] font-semibold tracking-[0.14em] text-slate uppercase">{t('other')}</p>
             <ul data-testid="quote-section-contact" className="mt-4 flex flex-wrap gap-2">
-              {(['freephone', 'office', 'mobile'] as const).map((id) => (
+              {(['mobile', 'freephone', 'office'] as const).map((id) => (
                 <li key={id}>
                   <a
                     href={phones[id].href}

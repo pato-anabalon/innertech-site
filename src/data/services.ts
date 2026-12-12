@@ -145,7 +145,7 @@ export const services: Service[] = [
     ]
   },
   {
-    slug: 'servicing-maintenance',
+    slug: 'gate-maintenance',
     name: { en: 'Servicing & maintenance' },
     statement: { en: 'Serviced every six months' },
     lead: { en: 'Inspection, maintenance and a written report, every six months.' },
@@ -175,7 +175,7 @@ export const services: Service[] = [
     ]
   },
   {
-    slug: 'intercoms-access-control',
+    slug: 'intercom-access-control',
     name: { en: 'Intercoms & access control' },
     statement: { en: 'Intercoms and phone control' },
     lead: { en: 'Video intercoms, keypads and phone control, so you can open the gate from anywhere.' },
@@ -203,7 +203,7 @@ export const services: Service[] = [
     ]
   },
   {
-    slug: 'custom-gates-fences',
+    slug: 'automatic-gates-fabrication',
     name: { en: 'Custom gates & fences' },
     statement: { en: 'Custom gates, built to suit' },
     lead: { en: 'Aluminium and steel gates designed with you, then installed and automated by us.' },
@@ -231,7 +231,7 @@ export const services: Service[] = [
     ]
   },
   {
-    slug: 'commercial-industrial',
+    slug: 'commercial-industrial-gates',
     name: { en: 'Commercial & industrial' },
     statement: { en: 'Sites, schools and body corporates' },
     lead: { en: 'Gates, barrier arms and access control for sites, schools and body corporates.' },
@@ -263,3 +263,6 @@ export const services: Service[] = [
 ];
 
 export const getService = (slug: string) => services.find((service) => service.slug === slug);
+
+// Service pages live at the root (/gate-repairs), the URLs the Google Ads brief asks for.
+export const servicePath = (slug: string) => `/${slug}`;

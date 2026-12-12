@@ -10,7 +10,7 @@ import { BrandLockup } from '@/components/atoms/brand-lockup';
 import { buttonClassName } from '@/components/atoms/button-link';
 import { LocaleSwitcher } from '@/components/molecules/locale-switcher';
 import { MenuCard } from '@/components/molecules/menu-card';
-import { siteConfig } from '@/data/site';
+import { mainPhone } from '@/data/site';
 import { Link } from '@/i18n/navigation';
 import type { MenuPanel } from '@/lib/site-menu';
 
@@ -31,7 +31,7 @@ export function MobileMenu({ id, open, onClose, panels }: MobileMenuProps) {
   const t = useTranslations();
   const scope = useRef<HTMLDivElement>(null);
   const shown = useRef(false);
-  const phone = siteConfig.phones.freephone;
+  const phone = mainPhone;
 
   // Every case study once, in the order the panels show them.
   const cards = panels
@@ -150,7 +150,10 @@ export function MobileMenu({ id, open, onClose, panels }: MobileMenuProps) {
         </ul>
       </div>
 
-      <div data-mobile-item className="frame mt-auto flex flex-col gap-5 pt-10 pb-8">
+      <div
+        data-mobile-item
+        className="frame mt-auto flex flex-col gap-5 pt-10 pb-[calc(var(--action-bar-height)+32px)]"
+      >
         <LocaleSwitcher className="text-[length:var(--text-small)]" />
         <a
           data-testid="mobile-menu-call"

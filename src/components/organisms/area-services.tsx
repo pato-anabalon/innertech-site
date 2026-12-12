@@ -1,5 +1,6 @@
 import { ArrowRight } from 'lucide-react';
 
+import { servicePath } from '@/data/services';
 import { Link } from '@/i18n/navigation';
 
 type AreaServicesProps = {
@@ -29,7 +30,7 @@ export function AreaServices({ heading, items }: AreaServicesProps) {
             <li key={item.slug} className="border-b border-ink/10">
               <Link
                 data-testid={`area-services-link-${item.slug}`}
-                href={`/services/${item.slug}`}
+                href={servicePath(item.slug)}
                 className="group flex min-h-20 items-center gap-5 py-4"
               >
                 <span className="font-display w-8 shrink-0 text-[length:var(--text-lead)] leading-none text-orange">
